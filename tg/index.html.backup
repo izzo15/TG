@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Taqueria Guadalajara - Authentic Mexican Cuisine | Ballston Spa, NY</title>
+  <meta name="description" content="Authentic Mexican cuisine at Taqueria Guadalajara in Ballston Spa, NY. Order delivery via GrubHub or pickup via Clover. Open Mon-Sun.">
+  <meta name="keywords" content="mexican food, taqueria, tacos, burritos, quesadillas, ballston spa, ny, delivery, pickup">
+  <meta name="author" content="Taqueria Guadalajara">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.taqueriaguadalajara.com/">
+  
+  <meta property="og:type" content="restaurant">
+  <meta property="og:title" content="Taqueria Guadalajara - Authentic Mexican Cuisine">
+  <meta property="og:description" content="Experience vibrant Mexican flavors in Ballston Spa, NY. Order delivery or pickup today!">
+ <meta property="og:url" content="https://www.taqueriaguadalajara.com">
+  <meta property="og:image" content="https://www.taqueriaguadalajara.com/assets/images/og-image.jpg">
+  <meta property="og:site_name" content="Taqueria Guadalajara">
+  <meta property="og:locale" content="en_US">
+  
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Taqueria Guadalajara - Authentic Mexican Cuisine">
+  <meta name="twitter:description" content="Experience vibrant Mexican flavors in Ballston Spa, NY. Order delivery or pickup today!">
+ <meta name="twitter:image" content="https://www.taqueriaguadalajara.com/assets/images/og-image.jpg">
+  
+  <meta name="application-name" content="Taqueria Guadalajara">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Taqueria GDL">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="mobile-web-app-capable" content="yes">
+ <meta name="msapplication-TileColor" content="#D4AF37">
+  <meta name="msapplication-tap-highlight" content="no">
+  <meta name="theme-color" content="#D4AF37">
+  
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+ <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Source+Sans+Pro:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'dorado': '#D4AF37',
+            'purpura': '#4A235A',
+            'rosa': '#E91E63',
+            'naranja': '#FF5722',
+          },
+          fontFamily: {
+            'display': ['"Cinzel Decorative"', 'cursive'],
+            'body': ['"Source Sans Pro"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+ <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Taqueria Guadalajara",
+    "image": "https://www.taqueriaguadalajara.com/restaurant-image.jpg",
+    "description": "Authentic Mexican cuisine in Ballston Spa, NY",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2007 Doubleday Ave",
+      "addressLocality": "Ballston Spa",
+      "addressRegion": "NY",
+      "postalCode": "12020",
+      "addressCountry": "US"
+    },
+    "telephone": "+1-518-309-1012",
+    "servesCuisine": "Mexican",
+    "priceRange": "$$",
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"],
+        "opens": "11:00",
+        "closes": "20:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Friday", "Saturday"],
+        "opens": "11:00",
+        "closes": "20:30"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Sunday",
+        "opens": "11:00",
+        "closes": "20:00"
+      }
+    ],
+    "acceptsReservations": "False"
+  }
+  </script>
+  
+  <link rel="stylesheet" href="assets/styles.css">
+  
+  <script src="assets/script.js"></script>
+</head>
+
+<body class="text-white">
+  <div class="loading-screen" id="loading-screen">
+    <img src="https://media-cdn.grubhub.com/image/upload/d_search:browse-images:default.jpg/w_300,q_100,fl_lossy,dpr_2.0,c_fit,f_auto,h_300/xiqlsuk15yx0btxbzpm3" alt="Taqueria Guadalajara Logo" class="loading-logo">
+    <div class="loading-text" data-en="Taqueria Guadalajara" data-es="Taqueria Guadalajara">Taqueria Guadalajara</div>
+    <div class="loading-subtext" data-en="Authentic Mexican Cuisine" data-es="Cocina Mexicana Auténtica">Authentic Mexican Cuisine</div>
+    <div class="loading-progress">
+      <div class="loading-progress-bar"></div>
+    </div>
+  </div>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <div class="language-toggle-container" id="language-toggle-container">
+    <span class="language-label active" id="label-en">EN</span>
+    <label class="toggle-switch">
+      <input type="checkbox" id="language-toggle">
+      <span class="toggle-slider"></span>
+    </label>
+    <span class="language-label" id="label-es">ES</span>
+  </div>
+
+  <!-- COLLAPSIBLE HOURS BANNER -->
+  <header class="hours-banner" role="banner" aria-label="Hours of operation" id="hours-banner">
+    <div class="container mx-auto px-4">
+      <div class="hours-content">
+        <i class="fas fa-clock hours-icon" aria-hidden="true"></i>
+        <div class="hours-text" role="status" aria-live="polite">
+          <span class="hours-day">
+            <span data-en="Mon-Thu:" data-es="Lun-Jue:">Mon-Thu:</span>
+            <span class="hours-time" data-en="11AM-8PM" data-es="1AM-8PM">11AM-8PM</span>
+          </span>
+          <span class="hours-day">
+            <span data-en="Fri-Sat:" data-es="Vie-Sáb:">Fri-Sat:</span>
+            <span class="hours-time" data-en="11AM-8:30PM" data-es="11AM-8:30PM">11AM-8:30PM</span>
+          </span>
+          <span class="hours-day">
+            <span data-en="Sun:" data-es="Dom:">Sun:</span>
+            <span class="hours-time" data-en="11AM-8PM" data-es="11AM-8PM">11AM-8PM</span>
+          </span>
+        </div>
+      </div>
+    </div>
+    <button class="hours-toggle" id="hours-toggle" aria-label="Toggle hours display">
+      <i class="fas fa-chevron-up" id="hours-toggle-icon"></i>
+    </button>
+  </header>
+
+  <button class="hamburger-menu" id="hamburger-menu" aria-label="Toggle navigation menu">
+    <i class="fas fa-bars"></i>
+    <span data-en="Menu" data-es="Menú">Menu</span>
+  </button>
+
+  <div class="mobile-nav-menu" id="mobile-nav-menu">
+    <a href="#home" data-en="Home" data-es="Inicio">Home</a>
+    <a href="#location" data-en="Location" data-es="Ubicación">Location</a>
+    <a href="tel:+15183091012" class="phone-nav-link">
+      <i class="fas fa-phone" aria-hidden="true"></i> <span data-en="Call Us" data-es="Llámanos">Call Us</span>
+    </a>
+    <a href="#contact" data-en="Contact" data-es="Contacto">Contact</a>
+    <a href="menu.html" data-en="Full Menu" data-es="Menú Completo">Full Menu</a>
+  </div>
+
+  <nav class="main-nav" role="navigation" aria-label="Main navigation">
+    <div class="container mx-auto px-4">
+      <div class="nav-menu">
+        <a href="#home" data-en="Home" data-es="Inicio">Home</a>
+        <a href="#location" data-en="Location" data-es="Ubicación">Location</a>
+        <a href="tel:+15183091012" class="phone-nav-link">
+          <i class="fas fa-phone" aria-hidden="true"></i> <span>(518) 309-1012</span>
+        </a>
+        <a href="#contact" data-en="Contact" data-es="Contacto">Contact</a>
+        <a href="menu.html" data-en="Full Menu" data-es="Menú Completo">Full Menu</a>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main-content" class="main-content px-4 content-reveal">
+    <div class="container mx-auto max-w-6xl">
+      <div class="typewriter-container animate-on-scroll">
+        <h1 class="main-heading typewriter" data-en="TAQUERIA GUADALAJARA" data-es="TAQUERIA GUADALAJARA">TAQUERIA GUADALAJARA</h1>
+      </div>
+      
+      <p class="sub-heading animate-on-scroll" style="transition-delay: 0.2s;" data-en="Authentic Mexican Cuisine" data-es="Cocina Mexicana Auténtica">Authentic Mexican Cuisine</p>
+      
+      <p class="card-description text-lg max-w-2xl mx-auto mb-6 text-center animate-on-scroll" style="transition-delay: 0.4s;"
+         data-en="Experience the vibrant flavors of Mexico with our traditional recipes, fresh ingredients, and warm hospitality." 
+         data-es="Experimenta los vibrantes sabores de México con nuestras recetas tradicionales, ingredientes frescos y cálida hospitalidad.">
+        Experience the vibrant flavors of Mexico with our traditional recipes, fresh ingredients, and warm hospitality.
+      </p>
+      
+      <section id="order" class="section-bg rounded-xl p-6 shadow-2xl animate-on-scroll" style="transition-delay: 0.6s;">
+        <h2 class="section-heading" data-en="Order Now" data-es="Ordenar Ahora">Order Now</h2>
+        <div class="order-cards-container">
+          
+          <div class="order-card delivery animate-on-scroll">
+            <h3 class="card-heading">Delivery <i class="fas fa-motorcycle text-naranja" aria-hidden="true"></i></h3>
+            <p class="card-description" data-en="Get our delicious food delivered right to your door." data-es="Recibe nuestra deliciosa comida en la puerta de tu casa.">
+              Get our delicious food delivered right to your door.
+            </p>
+            <ul class="feature-list">
+              <li data-en="Fast and reliable service" data-es="Servicio rápido y confiable">Fast and reliable service</li>
+              <li data-en="Track your order in real-time" data-es="Rastrea tu pedido en tiempo real">Track your order in real-time</li>
+            </ul>
+            <a href="https://www.grubhub.com/restaurant/taqueria-guadalajara/2625299" target="_blank" rel="noopener noreferrer" class="order-button delivery mt-4" data-en="Order on GrubHub" data-es="Ordenar en GrubHub">
+              <i class="fas fa-external-link-alt mr-2" aria-hidden="true"></i> Order on GrubHub
+            </a>
+          </div>
+
+          <div class="order-card pickup animate-on-scroll">
+            <h3 class="card-heading">Pickup <i class="fas fa-bag-shopping text-dorado" aria-hidden="true"></i></h3>
+            <p class="card-description" data-en="Place your order online and pick it up at the counter." data-es="Haz tu pedido en línea y recógelo en el mostrador.">
+              Place your order online and pick it up at the counter.
+            </p>
+            <ul class="feature-list">
+              <li data-en="Convenient online ordering" data-es="Pedido en línea conveniente">Convenient online ordering</li>
+              <li data-en="Ready in minutes" data-es="Listo en minutos">Ready in minutes</li>
+            </ul>
+            <a href="https://order.clover.com/online/taqueria-guadalajara-ballston-spa" target="_blank" rel="noopener noreferrer" class="order-button pickup mt-4" data-en="Order for Pickup" data-es="Ordenar para Recoger">
+              <i class="fas fa-shopping-basket mr-2" aria-hidden="true"></i> Order for Pickup
+            </a>
+          </div>
+          
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Location Section with Google Maps -->
+  <section id="location" class="section-bg rounded-xl p-6 shadow-2xl mt-8 animate-on-scroll">
+    <h2 class="section-heading" data-en="Location & Hours" data-es="Ubicación y Horarios">Location & Hours</h2>
+    
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+      <!-- Map Section -->
+      <div class="map-container">
+        <div id="map" class="w-full h-80 rounded-lg shadow-lg" style="background: linear-gradient(135deg, #4A235A 0%, #2D1B36 100%);">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2927.184833197854!2d-73.8646356245872!3d43.01234007115949!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89de077e0d23a2d5%3A0x86d2d2a8b0d8c4c0!2s2007%20Doubleday%20Ave%2C%20Ballston%20Spa%2C%20NY%2012020!5e0!3m2!1sen!2sus!4v1689871234567!5m2!1sen!2sus" 
+            width="100%" 
+            height="320" 
+            style="border:0; border-radius: 8px;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Taqueria Guadalajara Location Map">
+          </iframe>
+        </div>
+      
+      <!-- Address and Hours -->
+      <div class="location-info">
+        <div class="contact-info mb-6">
+          <h3 class="card-heading mb-4" data-en="Visit Us" data-es="Visítenos">Visit Us</h3>
+          <div class="space-y-3">
+            <p class="flex items-start">
+              <i class="fas fa-map-marker-alt text-dorado mt-1 mr-3" aria-hidden="true"></i>
+              <span>
+                <strong data-en="Address:" data-es="Dirección:">Address:</strong><br>
+                2007 Doubleday Ave, Ballston Spa, NY 12020
+              </span>
+            </p>
+            <p class="flex items-start">
+              <i class="fas fa-phone text-dorado mt-1 mr-3" aria-hidden="true"></i>
+              <span>
+                <strong data-en="Phone:" data-es="Teléfono:">Phone:</strong><br>
+                <a href="tel:+15183091012" class="hover:text-naranja">(518) 309-1012</a>
+              </span>
+            </p>
+            <p class="flex items-start">
+              <i class="fas fa-envelope text-dorado mt-1 mr-3" aria-hidden="true"></i>
+              <span>
+                <strong data-en="Email:" data-es="Correo:">Email:</strong><br>
+                <a href="mailto:info@taqueriaguadalajara.com" class="hover:text-naranja">info@taqueriaguadalajara.com</a>
+              </span>
+            </p>
+          </div>
+        </div>
+        
+        <div class="hours-info">
+          <h3 class="card-heading mb-4" data-en="Hours" data-es="Horarios">Hours</h3>
+          <div class="space-y-2">
+            <div class="flex justify-between items-center p-2 rounded bg-white/10">
+              <span data-en="Monday - Thursday:" data-es="Lunes - Jueves:">Monday - Thursday:</span>
+              <span class="font-semibold text-dorado" data-en="1AM - 8PM" data-es="11AM - 8PM">11AM - 8PM</span>
+            </div>
+            <div class="flex justify-between items-center p-2 rounded bg-white/10">
+              <span data-en="Friday - Saturday:" data-es="Viernes - Sábado:">Friday - Saturday:</span>
+              <span class="font-semibold text-dorado" data-en="11AM - 8:30PM" data-es="11AM - 8:30PM">11AM - 8:30PM</span>
+            </div>
+            <div class="flex justify-between items-center p-2 rounded bg-white/10">
+              <span data-en="Sunday:" data-es="Domingo:">Sunday:</span>
+              <span class="font-semibold text-dorado" data-en="11AM - 8PM" data-es="1AM - 8PM">11AM - 8PM</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+ </section>
+  
+  <!-- Google Reviews Section -->
+  <section id="reviews" class="section-bg rounded-xl p-6 shadow-2xl mt-8 animate-on-scroll">
+    <h2 class="section-heading" data-en="Customer Reviews" data-es="Reseñas de Clientes">Customer Reviews</h2>
+    
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Review 1 -->
+      <div class="card-bg rounded-xl p-6 hover-float-up">
+        <div class="flex items-center mb-4">
+          <div class="text-dorado text-xl mr-2">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <span class="text-dorado font-bold ml-2">5.0</span>
+        </div>
+        <p class="text-gray-300 mb-4" data-en="Absolutely amazing food! The tacos al pastor are the best I've ever had. The staff is friendly and the atmosphere is great." data-es="¡Comida absolutamente increíble! Los tacos al pastor son los mejores que he probado. El personal es amable y el ambiente es genial.">
+          Absolutely amazing food! The tacos al pastor are the best I've ever had. The staff is friendly and the atmosphere is great.
+        </p>
+        <div class="flex items-center">
+          <div class="w-10 h-10 bg-dorado rounded-full flex items-center justify-center mr-3">
+            <span class="text-purpura font-bold">JD</span>
+          </div>
+          <div>
+            <p class="font-bold text-dorado" data-en="John D." data-es="John D.">John D.</p>
+            <p class="text-sm text-gray-400" data-en="Regular Customer" data-es="Cliente Regular">Regular Customer</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Review 2 -->
+      <div class="card-bg rounded-xl p-6 hover-float-up">
+        <div class="flex items-center mb-4">
+          <div class="text-dorado text-xl mr-2">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <span class="text-dorado font-bold ml-2">5.0</span>
+        </div>
+        <p class="text-gray-300 mb-4" data-en="Best Mexican food in Ballston Spa! The carne asada plate is incredible and the horchata is authentic. Highly recommend!" data-es="¡La mejor comida mexicana en Ballston Spa! El plato de carne asada es increíble y la horchata es auténtica. ¡Altamente recomendado!">
+          Best Mexican food in Ballston Spa! The carne asada plate is incredible and the horchata is authentic. Highly recommend!
+        </p>
+        <div class="flex items-center">
+          <div class="w-10 h-10 bg-dorado rounded-full flex items-center justify-center mr-3">
+            <span class="text-purpura font-bold">MS</span>
+          </div>
+          <div>
+            <p class="font-bold text-dorado" data-en="Maria S." data-es="Maria S.">Maria S.</p>
+            <p class="text-sm text-gray-400" data-en="Food Lover" data-es="Amante de la Comida">Food Lover</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Review 3 -->
+      <div class="card-bg rounded-xl p-6 hover-float-up">
+        <div class="flex items-center mb-4">
+          <div class="text-dorado text-xl mr-2">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+          <span class="text-dorado font-bold ml-2">4.5</span>
+        </div>
+        <p class="text-gray-300 mb-4" data-en="Great service and delicious food. The burritos are huge and packed with flavor. Will definitely be coming back!" data-es="Gran servicio y comida deliciosa. Los burritos son enormes y llenos de sabor. ¡Definitivamente volveré!">
+          Great service and delicious food. The burritos are huge and packed with flavor. Will definitely be coming back!
+        </p>
+        <div class="flex items-center">
+          <div class="w-10 h-10 bg-dorado rounded-full flex items-center justify-center mr-3">
+            <span class="text-purpura font-bold">RP</span>
+          </div>
+          <div>
+            <p class="font-bold text-dorado" data-en="Robert P." data-es="Robert P.">Robert P.</p>
+            <p class="text-sm text-gray-400" data-en="Local Resident" data-es="Residente Local">Local Resident</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center mt-8">
+      <a href="https://www.google.com/search?q=taqueria+guadalajara+ballston+spa+reviews" target="_blank" rel="noopener noreferrer" class="inline-flex items-center bg-dorado hover:bg-yellow-600 text-purpura font-bold py-3 px-6 rounded-full transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl">
+        <i class="fab fa-google mr-2"></i>
+        <span data-en="See All Reviews on Google" data-es="Ver Todas las Reseñas en Google">See All Reviews on Google</span>
+      </a>
+    </div>
+  </section>
+  
+  <!-- Photo Gallery Section -->
+  <section id="gallery" class="section-bg rounded-xl p-6 shadow-2xl mt-8 animate-on-scroll">
+    <h2 class="section-heading" data-en="Photo Gallery" data-es="Galería de Fotos">Photo Gallery</h2>
+    
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+      <!-- Gallery Images -->
+      <div class="gallery-item rounded-xl overflow-hidden shadow-lg hover-float-up transform transition-all duration-300">
+        <img src="assets/images/468409149_1002358478351782_62584771981108421_n.jpg" alt="Delicious Tacos" class="w-full h-48 object-cover hover:scale-110 transition-transform duration-500" loading="lazy">
+        <div class="card-bg p-3">
+          <h3 class="font-bold text-dorado text-center" data-en="Tacos" data-es="Tacos">Tacos</h3>
+        </div>
+      
+      <div class="gallery-item rounded-xl overflow-hidden shadow-lg hover-float-up transform transition-all duration-300">
+        <img src="assets/images/474137334_623721733497412_1937471710652188961_n.jpg" alt="Authentic Burrito" class="w-full h-48 object-cover hover:scale-110 transition-transform duration-500" loading="lazy">
+        <div class="card-bg p-3">
+          <h3 class="font-bold text-dorado text-center" data-en="Burrito" data-es="Burrito">Burrito</h3>
+        </div>
+      
+      <div class="gallery-item rounded-xl overflow-hidden shadow-lg hover-float-up transform transition-all duration-300">
+        <img src="assets/images/476245961_635801942289391_2212516152586892524_n.jpg" alt="Quesadilla" class="w-full h-48 object-cover hover:scale-110 transition-transform duration-500" loading="lazy">
+        <div class="card-bg p-3">
+          <h3 class="font-bold text-dorado text-center" data-en="Quesadilla" data-es="Quesadilla">Quesadilla</h3>
+        </div>
+      
+      <div class="gallery-item rounded-xl overflow-hidden shadow-lg hover-float-up transform transition-all duration-300">
+        <img src="assets/images/478253613_641721411697444_8741932374930340007_n.jpg" alt="Enchiladas" class="w-full h-48 object-cover hover:scale-110 transition-transform duration-500" loading="lazy">
+        <div class="card-bg p-3">
+          <h3 class="font-bold text-dorado text-center" data-en="Enchiladas" data-es="Enchiladas">Enchiladas</h3>
+        </div>
+      
+      <div class="gallery-item rounded-xl overflow-hidden shadow-lg hover-float-up transform transition-all duration-300">
+        <img src="assets/images/bsuld0eavveommtvipna.webp" alt="Restaurant Interior" class="w-full h-48 object-cover hover:scale-110 transition-transform duration-500" loading="lazy">
+        <div class="card-bg p-3">
+          <h3 class="font-bold text-dorado text-center" data-en="Interior" data-es="Interior">Interior</h3>
+        </div>
+      
+      <div class="gallery-item rounded-xl overflow-hidden shadow-lg hover-float-up transform transition-all duration-300">
+        <img src="assets/images/468409149_1002358478351782_62584771981108421_n.jpg" alt="Delicious Tacos" class="w-full h-48 object-cover hover:scale-110 transition-transform duration-500" loading="lazy">
+        <div class="card-bg p-3">
+          <h3 class="font-bold text-dorado text-center" data-en="Tacos" data-es="Tacos">Tacos</h3>
+        </div>
+      
+      <div class="gallery-item rounded-xl overflow-hidden shadow-lg hover-float-up transform transition-all duration-300">
+        <img src="assets/images/474137334_623721733497412_1937471710652188961_n.jpg" alt="Authentic Burrito" class="w-full h-48 object-cover hover:scale-110 transition-transform duration-50" loading="lazy">
+        <div class="card-bg p-3">
+          <h3 class="font-bold text-dorado text-center" data-en="Burrito" data-es="Burrito">Burrito</h3>
+        </div>
+      
+      <div class="gallery-item rounded-xl overflow-hidden shadow-lg hover-float-up transform transition-all duration-300">
+        <img src="assets/images/476245961_635801942289391_2212516152586892524_n.jpg" alt="Quesadilla" class="w-full h-48 object-cover hover:scale-110 transition-transform duration-500" loading="lazy">
+        <div class="card-bg p-3">
+          <h3 class="font-bold text-dorado text-center" data-en="Quesadilla" data-es="Quesadilla">Quesadilla</h3>
+        </div>
+      </div>
+      
+      <div class="gallery-item rounded-xl overflow-hidden shadow-lg hover-float-up transform transition-all duration-300">
+        <img src="assets/images/478253613_6417214169744_874193237493034007_n.jpg" alt="Enchiladas" class="w-full h-48 object-cover hover:scale-110 transition-transform duration-500" loading="lazy">
+        <div class="card-bg p-3">
+          <h3 class="font-bold text-dorado text-center" data-en="Enchiladas" data-es="Enchiladas">Enchiladas</h3>
+        </div>
+      </div>
+      
+      <div class="gallery-item rounded-xl overflow-hidden shadow-lg hover-float-up transform transition-all duration-300">
+        <img src="assets/images/bsuld0eavveommtvipna.webp" alt="Restaurant Interior" class="w-full h-48 object-cover hover:scale-110 transition-transform duration-500" loading="lazy">
+        <div class="card-bg p-3">
+          <h3 class="font-bold text-dorado text-center" data-en="Interior" data-es="Interior">Interior</h3>
+        </div>
+      
+      <div class="gallery-item rounded-xl overflow-hidden shadow-lg hover-float-up transform transition-all duration-300">
+        <img src="assets/images/new.jpg" alt="New Arrivals" class="w-full h-48 object-cover hover:scale-110 transition-transform duration-500" loading="lazy">
+        <div class="card-bg p-3">
+          <h3 class="font-bold text-dorado text-center" data-en="New Dishes" data-es="Nuevos Platos">New Dishes</h3>
+        </div>
+      </div>
+      
+      <div class="gallery-item rounded-xl overflow-hidden shadow-lg hover-float-up transform transition-all duration-300">
+        <img src="assets/images/Taqueria-Guadalajara_fbeb6a65f3f763ab2ad7ef844410bf86.jpg" alt="Taqueria Guadalajara" class="w-full h-48 object-cover hover:scale-110 transition-transform duration-500" loading="lazy">
+        <div class="card-bg p-3">
+          <h3 class="font-bold text-dorado text-center" data-en="Restaurant" data-es="Restaurante">Restaurant</h3>
+        </div>
+      </div>
+      
+      <div class="gallery-item rounded-xl overflow-hidden shadow-lg hover-float-up transform transition-all duration-300">
+        <img src="assets/images/unnamed.jpg" alt="Special Offer" class="w-full h-48 object-cover hover:scale-110 transition-transform duration-500" loading="lazy">
+        <div class="card-bg p-3">
+          <h3 class="font-bold text-dorado text-center" data-en="Specials" data-es="Especiales">Specials</h3>
+        </div>
+        
+        <div class="footer-section animate-on-scroll" style="transition-delay: 0.2s;">
+          <h3 data-en="Quick Links" data-es="Enlaces Rápidos">Quick Links</h3>
+          <ul class="list-none p-0">
+            <li><a href="menu.html" class="hover:text-naranja" data-en="Full Menu" data-es="Menú Completo">Full Menu</a></li>
+            <li><a href="#order" class="hover:text-naranja" data-en="Order Online" data-es="Ordenar en Línea">Order Online</a></li>
+            <li><a href="#contact" class="hover:text-naranja" data-en="Location" data-es="Ubicación">Location</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section animate-on-scroll" style="transition-delay: 0.4s;">
+          <h3 data-en="Follow Us" data-es="Síguenos">Follow Us</h3>
+          <div>
+            <a href="https://www.facebook.com/taqueriaguadalajaraballstonspa/" target="_blank" rel="noopener noreferrer" class="social-link">
+              <i class="fab fa-facebook-f" aria-hidden="true"></i> <span data-en="Facebook" data-es="Facebook">Facebook</span>
+            </a>
+            <a href="#" target="_blank" rel="noopener noreferrer" class="social-link">
+              <i class="fab fa-instagram" aria-hidden="true"></i> <span data-en="Instagram" data-es="Instagram">Instagram</span>
+            </a>
+          </div>
+        
+      </div>
+
+      <div class="divider"></div>
+
+      <p class="copyright">
+        &copy; <span id="current-year">2023</span> Taqueria Guadalajara. All Rights Reserved.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const loadingScreen = document.getElementById('loading-screen');
+      const mainContent = document.getElementById('main-content');
+      const hamburgerMenu = document.getElementById('hamburger-menu');
+      const mobileNavMenu = document.getElementById('mobile-nav-menu');
+      const navLinks = mobileNavMenu.querySelectorAll('a');
+      const languageToggle = document.getElementById('language-toggle');
+      const currentYear = document.getElementById('current-year');
+      const hoursBanner = document.getElementById('hours-banner');
+      const hoursToggle = document.getElementById('hours-toggle');
+      const hoursToggleIcon = document.getElementById('hours-toggle-icon');
+      
+      // Set current year in footer
+      currentYear.textContent = new Date().getFullYear();
+
+      // --- 1. Loading Screen Logic ---
+      setTimeout(() => {
+        loadingScreen.style.opacity = '0';
+        loadingScreen.style.transform = 'translateY(-100%)';
+        mainContent.classList.add('content-visible');
+        document.body.style.overflow = 'auto';
+
+        // Remove the loading screen after the transition
+        setTimeout(() => {
+          loadingScreen.remove();
+        }, 1200);
+      }, 2500);
+
+      // --- 2. Collapsible Hours Banner Logic ---
+      let isHoursCollapsed = false;
+      
+      // Auto-collapse hours after 2 seconds
+      setTimeout(() => {
+        collapseHours();
+      }, 2000);
+      
+      function collapseHours() {
+        hoursBanner.classList.add('collapsed');
+        hoursToggleIcon.className = 'fas fa-chevron-down';
+        isHoursCollapsed = true;
+      }
+      
+      function expandHours() {
+        hoursBanner.classList.remove('collapsed');
+        hoursToggleIcon.className = 'fas fa-chevron-up';
+        isHoursCollapsed = false;
+      }
+      
+      hoursToggle.addEventListener('click', function() {
+        if (isHoursCollapsed) {
+          expandHours();
+        } else {
+          collapseHours();
+        }
+      });
+      
+      // Also allow clicking on the banner to expand it
+      hoursBanner.addEventListener('click', function(e) {
+        if (isHoursCollapsed && e.target !== hoursToggle) {
+          expandHours();
+        }
+      });
+
+      // --- 3. Hamburger Menu Logic (Smooth Dropdown) ---
+      
+      const toggleMobileMenu = () => {
+          const isActive = mobileNavMenu.classList.contains('active');
+          if (isActive) {
+              // Close menu
+              mobileNavMenu.classList.remove('active');
+              hamburgerMenu.classList.remove('is-active');
+              hamburgerMenu.setAttribute('aria-expanded', 'false');
+              hamburgerMenu.querySelector('i').className = 'fas fa-bars';
+          } else {
+              // Open menu
+              mobileNavMenu.classList.add('active');
+              hamburgerMenu.classList.add('is-active');
+              hamburgerMenu.setAttribute('aria-expanded', 'true');
+              hamburgerMenu.querySelector('i').className = 'fas fa-times';
+          }
+      };
+
+      hamburgerMenu.addEventListener('click', toggleMobileMenu);
+
+      // Close menu when a link is clicked
+      navLinks.forEach(link => {
+          link.addEventListener('click', () => {
+              if (window.innerWidth <= 768) {
+                  toggleMobileMenu();
+              }
+          });
+      });
+      
+      // Close mobile menu if resized to desktop view
+      window.addEventListener('resize', () => {
+          if (window.innerWidth > 768 && mobileNavMenu.classList.contains('active')) {
+              mobileNavMenu.classList.remove('active');
+              hamburgerMenu.classList.remove('is-active');
+              hamburgerMenu.setAttribute('aria-expanded', 'false');
+              hamburgerMenu.querySelector('i').className = 'fas fa-bars';
+          }
+      });
+
+      // --- 4. Language Toggle Logic ---
+      const langElements = document.querySelectorAll('[data-en], [data-es]');
+      const labelEn = document.getElementById('label-en');
+      const labelEs = document.getElementById('label-es');
+
+      const setLanguage = (lang) => {
+        langElements.forEach(el => {
+          el.textContent = el.getAttribute(`data-${lang}`);
+        });
+        
+        if (lang === 'en') {
+            labelEn.classList.add('active');
+            labelEs.classList.remove('active');
+        } else {
+            labelEn.classList.remove('active');
+            labelEs.classList.add('active');
+        }
+        localStorage.setItem('appLang', lang);
+      };
+
+      // Check for stored language or default to English
+      const storedLang = localStorage.getItem('appLang') || 'en';
+      if (storedLang === 'es') {
+          languageToggle.checked = true;
+          setLanguage('es');
+      } else {
+          setLanguage('en');
+      }
+
+      languageToggle.addEventListener('change', function() {
+        if (this.checked) {
+          setLanguage('es');
+        } else {
+          setLanguage('en');
+        }
+      });
+
+      // --- 5. Scroll Animation Logic (Intersection Observer) ---
+      const animateElements = document.querySelectorAll('.animate-on-scroll');
+      
+      const observerOptions = {
+        root: null,
+        rootMargin: '0px',
+        threshold: 0.1
+      };
+      
+      const observer = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('scrolled');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, observerOptions);
+      
+      animateElements.forEach(el => {
+        observer.observe(el);
+      });
+      
+    });
+  </script>
+</body>
+</html>

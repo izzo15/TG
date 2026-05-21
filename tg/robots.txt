@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Sitemap: https://taqueriaguadalajara.netlify.app/sitemap.xml
+
+# Block sensitive files
+Disallow: /admin/
+Disallow: /login/
+Disallow: /config/
+
+# Crawl-delay for politeness
+Crawl-delay: 10

@@ -1,0 +1,29 @@
+{
+  "name": "arriba-taqueria",
+  "version": "1.0.0",
+  "description": "Taqueria Guadalajara - Authentic Mexican Cuisine",
+  "main": "service-worker.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "http-server -o",
+    "dev": "http-server -o -c-1",
+    "build": "npm run minify-css && npm run minify-js",
+    "minify-css": "cleancss -o assets/styles.min.css assets/styles.css",
+    "minify-js": "uglifyjs assets/script.js -o assets/script.min.js -c -m"
+  },
+  "keywords": [
+    "restaurant",
+    "mexican",
+    "taqueria",
+    "food",
+    "delivery"
+  ],
+  "author": "Taqueria Guadalajara",
+  "license": "ISC",
+  "devDependencies": {
+    "clean-css-cli": "^5.6.2",
+    "http-server": "^14.1.1",
+    "uglify-js": "^3.17.4"
+  },
+  "dependencies": {}
+}

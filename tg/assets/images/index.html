@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Taqueria Guadalajara — Photo Gallery</title>
+  <style>
+    :root {
+      --jalisco-green: #53B364;
+      --fiesta-red: #E23B2D;
+      --cream: #F2E3C2;
+      --sky: #61A9E6;
+      --terracotta: #C26B3A;
+      --charcoal: #333333;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Inter, Arial, sans-serif;
+      color: var(--charcoal);
+      background: #fafafa;
+    }
+    .topbar {
+      background: var(--jalisco-green);
+      color: #fff;
+      padding: 12px 16px;
+      text-align: center;
+      font-weight: 700;
+      font-size: 1rem;
+    }
+    header {
+      background: linear-gradient(120deg, var(--cream), #fff);
+      border-bottom: 6px solid var(--fiesta-red);
+    }
+    .container { max-width: 1080px; margin: 0 auto; padding: 24px; }
+    .brand {
+      display: flex;
+      gap: 24px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .brand img {
+      width: 100%;
+      max-width: 520px;
+      border-radius: 8px;
+      box-shadow: 0 8px 24px rgba(0,0,0,.12);
+      object-fit: cover;
+    }
+    h1 { margin: 0 0 8px 0; font-size: clamp(1.6rem, 4vw, 2.5rem); }
+    .tagline { font-size: 1.1rem; color: #555; }
+    .cta { margin-top: 16px; display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn {
+      padding: 12px 18px;
+      border-radius: 8px;
+      border: 2px solid var(--fiesta-red);
+      color: #fff;
+      background: var(--fiesta-red);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.95rem;
+      transition: all 0.2s ease;
+      display: inline-block;
+      text-align: center;
+    }
+    .btn:hover { opacity: 0.9; transform: translateY(-1px); }
+    .btn.alt { background: #fff; color: var(--fiesta-red); }
+    .swatches {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+      gap: 10px;
+      margin-top: 18px;
+    }
+    .swatch {
+      border-radius: 10px;
+      padding: 12px;
+      color: #fff;
+      font-size: 0.8rem;
+      line-height: 1.2;
+      text-shadow: 0 1px 0 rgba(0,0,0,.25);
+      text-align: center;
+    }
+    .swatch small { display: block; opacity: .9; }
+    .section { padding: 40px 0; border-top: 1px solid #eee; }
+    .section h2 { margin-bottom: 1rem; font-size: clamp(1.2rem, 3vw, 1.6rem); }
+    .grid { display: grid; gap: 18px; }
+    @media (min-width: 768px) { .grid.cols-3 { grid-template-columns: repeat(3, 1fr); } }
+    @media (max-width: 767px) { .grid.cols-3 { grid-template-columns: repeat(2, 1fr); } }
+    .card {
+      border: 1px solid #eee;
+      border-radius: 12px;
+      padding: 16px;
+      background: #fff;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .card:hover { transform: translateY(-3px); box-shadow: 0 6px 18px rgba(0,0,0,.12); }
+    .card h3 { margin-bottom: 8px; color: var(--charcoal); }
+    .card p { color: #666; font-size: 0.9rem; line-height: 1.4; }
+    .gallery { display: grid; gap: 16px; }
+    @media (min-width: 768px) { .gallery { grid-template-columns: 1fr 1fr; } }
+    .gallery img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 6px 18px rgba(0,0,0,.12);
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+    .gallery img:hover { transform: scale(1.02); }
+    footer { background: #111; color: #eee; padding: 24px; text-align: center; }
+    footer a { color: #aaa; text-decoration: none; }
+    footer a:hover { color: #fff; }
+  </style>
+</head>
+<body>
+  <div class="topbar">Authentic Jalisco flavors, right in your neighborhood.</div>
+
+  <header>
+    <div class="container">
+      <div class="brand">
+        <!-- Original logo image preserved -->
+        <img src="https://media-cdn.grubhub.com/image/upload/d_search:browse-images:default.jpg/w_300,q_100,fl_lossy,dpr_2.0,c_fit,f_auto,h_300/xiqlsuk15yx0btxbzpm3.webp"
+             alt="Taqueria Guadalajara exterior and storefront" />
+        <div>
+          <h1>Taqueria Guadalajara</h1>
+          <p class="tagline">Hand-crafted tacos, fresh salsas, every day.</p>
+          <div class="cta">
+            <a href="https://www.grubhub.com/restaurant/taqueria-guadalajara-mexican-restaurant-2007-doubleday-ave-ballston-spa/3115965"
+               target="_blank" rel="noopener noreferrer" class="btn">Order Now</a>
+            <a href="/menu.html" class="btn alt">View Menu</a>
+          </div>
+
+          <div class="swatches" role="list" aria-label="Brand color palette">
+            <div class="swatch" style="background:var(--jalisco-green)" role="listitem"><b>Jalisco Green</b><small>#53B364</small></div>
+            <div class="swatch" style="background:var(--fiesta-red)" role="listitem"><b>Fiesta Red</b><small>#E23B2D</small></div>
+            <div class="swatch" style="background:var(--cream);color:#333;text-shadow:none" role="listitem"><b>Cream Stucco</b><small>#F2E3C2</small></div>
+            <div class="swatch" style="background:var(--sky)" role="listitem"><b>Sky Blue</b><small>#61A9E6</small></div>
+            <div class="swatch" style="background:var(--terracotta)" role="listitem"><b>Terracotta</b><small>#C26B3A</small></div>
+            <div class="swatch" style="background:var(--charcoal)" role="listitem"><b>Charcoal</b><small>#333333</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" role="main">
+    <section class="section" aria-labelledby="about-heading">
+      <h2 id="about-heading" style="margin-top:0">About</h2>
+      <p>Family-owned taqueria bringing the taste of Guadalajara — hand-pressed tortillas, sizzling meats, and house salsas in a vibrant, welcoming space. Dine by the folklórico mural or relax on the patio.</p>
+    </section>
+
+    <section id="menu" class="section" aria-labelledby="menu-highlights-heading">
+      <h2 id="menu-highlights-heading" style="margin-top:0">Menu Highlights</h2>
+      <div class="grid cols-3">
+        <div class="card">
+          <h3>Tacos</h3>
+          <p>Carne Asada &bull; Al Pastor &bull; Carnitas &bull; Pollo &bull; Veggie</p>
+        </div>
+        <div class="card">
+          <h3>Burritos</h3>
+          <p>Classic &bull; California &bull; Wet (red/green sauce)</p>
+        </div>
+        <div class="card">
+          <h3>Quesadillas</h3>
+          <p>Three-cheese &bull; Asada &bull; Pastor</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="gallery-heading">
+      <h2 id="gallery-heading">Photo Gallery</h2>
+      <p class="tagline" style="margin-bottom:16px">A glimpse inside our taqueria.</p>
+      <div class="gallery">
+        <!-- Preserved original images with proper alt text -->
+        <img src="https://media-cdn.grubhub.com/image/upload/d_search:browse-images:default.jpg/w_300,q_100,fl_lossy,dpr_2.0,c_fit,f_auto,h_300/xiqlsuk15yx0btxbzpm3.webp"
+             alt="Taqueria Guadalajara storefront exterior with green and cream facade" loading="lazy">
+        <img src="/assets/images/og-image.jpg"
+             alt="Interior dining area of Taqueria Guadalajara" loading="lazy">
+        <img src="/assets/images/taqueria-guadalajara_fbeb6a65f3f763ab2ad7ef844410bf86.jpg"
+             alt="Authentic Mexican food platters at Taqueria Guadalajara" loading="lazy">
+        <img src="/assets/images/new.jpg"
+             alt="Featured menu items at Taqueria Guadalajara" loading="lazy">
+        <img src="/assets/images/468409149_1002358478351782_62584771981108421_n.jpg"
+             alt="Tacos and burritos display at Taqueria Guadalajara" loading="lazy">
+        <img src="/assets/images/474137334_623721733497412_1937471710652188961_n.jpg"
+             alt="Kitchen preparation at Taqueria Guadalajara" loading="lazy">
+        <img src="/assets/images/bsuld0eavveommtvipna.webp"
+             alt="Traditional Mexican food presentation" loading="lazy">
+        <img src="/assets/images/unnamed.jpg"
+             alt="Exterior view of Taqueria Guadalajara" loading="lazy">
+      </div>
+    </section>
+
+    <footer role="contentinfo">
+      <p>Built with care &bull; Taqueria Guadalajara &bull; 2007 Doubleday Ave, Ballston Spa, NY 12020</p>
+      <p style="margin-top:8px;font-size:0.85rem;">
+        <a href="https://www.facebook.com/arribataqueriaguadalajara/" target="_blank" rel="noopener noreferrer">Facebook</a> &bull;
+        <a href="https://www.instagram.com/arribataqueriaguadalajara/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      </p>
+    </footer>
+  </main>
+</body>
+</html>

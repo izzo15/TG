@@ -1,0 +1,156 @@
+{
+  "recommendations": {
+    "layout_improvements": [
+      {
+        "type": "layout",
+        "priority": "high",
+        "action": "Simplify header navigation to reduce visual clutter",
+        "description": "Streamline the header to focus on essential elements: logo, primary navigation, and order buttons",
+        "code_snippet": {
+          "html": "<!-- Simplified header structure -->\n<nav class=\"main-nav simplified\">\n  <div class=\"container mx-auto px-4\">\n    <div class=\"nav-menu\">\n      <a href=\"#home\" class=\"nav-logo\">\n        <img src=\"logo.png\" alt=\"Taqueria Guadalajara\" class=\"logo-img\">\n      </a>\n      <div class=\"nav-order-buttons\">\n        <a href=\"#\" class=\"btn btn-delivery\">Delivery</a>\n        <a href=\"#\" class=\"btn btn-pickup\">Pickup</a>\n      </div>\n    </div>\n  </div>\n</nav>",
+          "css": ".simplified-header { background: rgba(74, 35, 90, 0.95); backdrop-filter: blur(10px); }\n.nav-menu { display: flex; justify-content: space-between; align-items: center; }\n.nav-logo { flex-shrink: 0; }\n.nav-order-buttons { display: flex; gap: 0.5rem; }"
+        }
+      },
+      {
+        "type": "layout",
+        "priority": "medium",
+        "action": "Improve content hierarchy with better spacing",
+        "description": "Add more whitespace between sections to improve readability and visual flow",
+        "code_snippet": {
+          "css": ".section { margin-bottom: 4rem; padding: 2rem 0; }\n.section-header { margin-bottom: 2.5rem; }\n@media (max-width: 768px) { .section { margin-bottom: 2.5rem; padding: 1.5rem 0; } }"
+        }
+      }
+    ],
+    "typography_improvements": [
+      {
+        "type": "typography",
+        "priority": "high",
+        "action": "Improve font hierarchy and readability",
+        "description": "Increase font sizes and improve contrast for better readability",
+        "code_snippet": {
+          "css": "body { font-size: 1rem; line-height: 1.6; }\nh1 { font-size: clamp(2rem, 5vw, 3.5rem); line-height: 1.2; margin-bottom: 1rem; }\nh2 { font-size: clamp(1.5rem, 4vw, 2.5rem); line-height: 1.3; margin-bottom: 1.5rem; }\nh3 { font-size: clamp(1.25rem, 3vw, 1.75rem); line-height: 1.4; margin-bottom: 1rem; }\np { font-size: 1.125rem; line-height: 1.7; margin-bottom: 1.25rem; }\n@media (max-width: 768px) { body { font-size: 0.95rem; } }"
+        }
+      },
+      {
+        "type": "typography",
+        "priority": "medium",
+        "action": "Add better text contrast for accessibility",
+        "description": "Ensure text meets WCAG contrast requirements",
+        "code_snippet": {
+          "css": ".text-primary { color: #D4AF37; } /* Dorado - good contrast */\n.text-secondary { color: rgba(255, 255, 255, 0.9); } /* High contrast white */\n.text-muted { color: rgba(255, 255, 255, 0.7); } /* Good contrast gray */\n.card-text { color: rgba(255, 255, 255, 0.9); } /* Improved card text contrast */"
+        }
+      }
+    ],
+    "color_palette_improvements": [
+      {
+        "type": "color",
+        "priority": "high",
+        "action": "Improve color contrast for accessibility",
+        "description": "Adjust color values to meet WCAG AA standards",
+        "code_snippet": {
+          "css": ":root {\n  --dorado: #D4AF37;\n  --dorado-light: #FFD700;\n  --dorado-dark: #B8860B;\n  --pura: #4A235A;\n  --purpura-light: #6C3483;\n  --pura-dark: #281432;\n  --text-light: #FFFFFF;\n  --text-light-90: rgba(255, 255, 255, 0.9);\n  --text-light-70: rgba(255, 255, 255, 0.7);\n  --bg-overlay: rgba(74, 35, 90, 0.9);\n}"
+        }
+      },
+      {
+        "type": "color",
+        "priority": "medium",
+        "action": "Create consistent color application",
+        "description": "Standardize color usage across components",
+        "code_snippet": {
+          "css": ".btn-primary { background-color: var(--dorado); color: var(--pura); }\n.btn-secondary { background-color: var(--naranja); color: white; }\n.btn-outline { background-color: transparent; border: 2px solid var(--dorado); color: var(--dorado); }\n.btn-outline:hover { background-color: var(--dorado); color: var(--pura); }\n.highlight { color: var(--dorado); font-weight: bold; }\n.subtle { color: var(--text-light-70); }"
+        }
+      }
+    ],
+    "ui_ux_improvements": [
+      {
+        "type": "ui",
+        "priority": "high",
+        "action": "Enhance menu item cards for better scannability",
+        "description": "Improve menu item presentation with better visual hierarchy",
+        "code_snippet": {
+          "html": "<div class=\"menu-item-card enhanced-card\">\n <div class=\"menu-item-header\">\n    <h3 class=\"menu-item-title\">Tacos</h3>\n    <span class=\"menu-item-price\">$14.00</span>\n  </div>\n  <div class=\"menu-item-meta\">\n    <div class=\"menu-item-icons\">\n      <span class=\"spicy-indicator\" title=\"Spicy\"></span>\n      <span class=\"veg-indicator\" title=\"Vegetarian\"></span>\n      <span class=\"gf-indicator\" title=\"Gluten-Free\"></span>\n    </div>\n  </div>\n  <p class=\"menu-item-description\">Corn tortilla with cilantro and onion, choice of meat</p>\n  <div class=\"menu-item-addons\">\n    <p class=\"menu-addon\">Choice of meat: al pastor, steak, chicken, pork, chorizo</p>\n    <p class=\"menu-addon\">Add shrimp +$2</p>\n  </div>\n</div>",
+          "css": ".enhanced-card { background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px); border: 1px solid rgba(212, 175, 55, 0.2); border-radius: 12px; padding: 1.5rem; transition: all 0.3s ease; }\n.menu-item-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.75rem; }\n.menu-item-title { font-family: 'Cinzel Decorative', cursive; font-size: 1.25rem; color: var(--dorado); margin: 0; flex: 1; }\n.menu-item-price { font-weight: bold; color: var(--dorado); align-self: flex-start; }\n.menu-item-meta { display: flex; justify-content: space-between; margin-bottom: 0.75rem; }\n.menu-item-icons { display: flex; gap: 0.5rem; }\n.menu-item-description { color: var(--text-light-90); margin: 0 0 1rem 0; line-height: 1.5; }\n.menu-addon { color: var(--text-light-70); font-size: 0.9rem; margin: 0.25rem 0; }"
+        }
+      },
+      {
+        "type": "ux",
+        "priority": "high",
+        "action": "Add micro-interactions and hover effects",
+        "description": "Improve user engagement with subtle animations",
+        "code_snippet": {
+          "css": ".hover-lift { transition: transform 0.3s ease, box-shadow 0.3s ease; }\n.hover-lift:hover { transform: translateY(-5px); box-shadow: 0 10px 25px rgba(0, 0, 0.2); }\n.btn:hover { transform: translateY(-2px); box-shadow: 0 5px 15px rgba(212, 175, 55, 0.4); }\n.fade-in { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease, transform 0.6s ease; }\n.fade-in.visible { opacity: 1; transform: translateY(0); }"
+        }
+      },
+      {
+        "type": "ui",
+        "priority": "medium",
+        "action": "Improve button consistency",
+        "description": "Standardize button styles across the site",
+        "code_snippet": {
+          "css": ".btn { display: inline-flex; align-items: center; justify-content: center; padding: 0.75rem 1.5rem; border-radius: 50px; font-weight: 600; text-decoration: none; transition: all 0.3s ease; cursor: pointer; border: none; gap: 0.5rem; }\n.btn-primary { background: var(--dorado); color: var(--purpura); }\n.btn-primary:hover { background: var(--dorado-dark); transform: translateY(-2px); box-shadow: 0 5px 15px rgba(212, 175, 55, 0.4); }\n.btn-secondary { background: var(--naranja); color: white; }\n.btn-secondary:hover { background: #E64A19; transform: translateY(-2px); box-shadow: 0 5px 15px rgba(255, 87, 34, 0.4); }\n.btn-outline { background: transparent; border: 2px solid var(--dorado); color: var(--dorado); }\n.btn-outline:hover { background: var(--dorado); color: var(--purpura); }"
+        }
+      }
+    ],
+    "mobile_improvements": [
+      {
+        "type": "mobile",
+        "priority": "high",
+        "action": "Optimize mobile navigation and menu display",
+        "description": "Improve mobile experience with better touch targets and organization",
+        "code_snippet": {
+          "html": "<!-- Mobile-optimized menu category navigation -->\n<div class=\"mobile-category-nav\">\n  <div class=\"container mx-auto px-2\">\n    <div class=\"mobile-category-slider\">\n      <a href=\"#appetizers\" class=\"category-pill\">Appetizers</a>\n      <a href=\"#tacos\" class=\"category-pill\">Tacos</a>\n      <a href=\"#burritos\" class=\"category-pill\">Burritos</a>\n      <a href=\"#quesadillas\" class=\"category-pill\">Quesadillas</a>\n      <a href=\"#enchiladas\" class=\"category-pill\">Enchiladas</a>\n      <a href=\"#platos-fuertes\" class=\"category-pill\">Main Dishes</a>\n      <a href=\"#sides\" class=\"category-pill\">Sides</a>\n      <a href=\"#drinks\" class=\"category-pill\">Drinks</a>\n    </div>\n  </div>\n</div>",
+          "css": ".mobile-category-nav { position: sticky; top: 70px; z-index: 100; background: rgba(45, 27, 54, 0.95); backdrop-filter: blur(10px); padding: 1rem 0; }\n.mobile-category-slider { display: flex; overflow-x: auto; gap: 0.75rem; padding: 0.5rem; scrollbar-width: none; -ms-overflow-style: none; }\n.mobile-category-slider::-webkit-scrollbar { display: none; }\n.category-pill { flex: 0 0 auto; background: rgba(212, 175, 55, 0.2); color: var(--dorado); padding: 0.75rem 1.25rem; border-radius: 50px; white-space: nowrap; transition: all 0.3s ease; text-decoration: none; font-size: 0.9rem; }\n.category-pill:hover, .category-pill.active { background: var(--dorado); color: var(--pura); }"
+        }
+      },
+      {
+        "type": "mobile",
+        "priority": "medium",
+        "action": "Improve touch targets and spacing",
+        "description": "Ensure all interactive elements meet accessibility standards",
+        "code_snippet": {
+          "css": "a, button, input, select, textarea { min-height: 44px; min-width: 44px; padding: 12px; }\n.menu-item-card { padding: 1.5rem; margin-bottom: 1.5rem; }\n.btn { min-height: 48px; padding: 1rem 1.5rem; font-size: 1rem; }\n@media (max-width: 768px) { .btn { min-height: 50px; padding: 1.125rem 1.75rem; } }"
+        }
+      }
+    ],
+    "accessibility_improvements": [
+      {
+        "type": "accessibility",
+        "priority": "high",
+        "action": "Improve color contrast and focus states",
+        "description": "Ensure all elements meet accessibility standards",
+        "code_snippet": {
+          "css": "a:focus, button:focus, input:focus, select:focus, textarea:focus { outline: 3px solid var(--dorado); outline-offset: 2px; }\n.high-contrast-text { color: var(--text-light); }\n.low-contrast-text { color: var(--text-light-70); }\n.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }"
+        }
+      },
+      {
+        "type": "accessibility",
+        "priority": "medium",
+        "action": "Add ARIA labels and semantic HTML",
+        "description": "Improve screen reader experience",
+        "code_snippet": {
+          "html": "<!-- Example of improved accessibility markup -->\n<nav aria-label=\"Main navigation\">\n  <ul role=\"menubar\">\n    <li role=\"none\">\n      <a href=\"#\" role=\"menuitem\" aria-current=\"page\">Home</a>\n    </li>\n  </ul>\n</nav>\n\n<main id=\"main-content\" role=\"main\">\n  <section aria-labelledby=\"menu-heading\">\n    <h2 id=\"menu-heading\">Our Menu</h2>\n    <div role=\"list\" aria-label=\"Menu items\">\n      <div role=\"listitem\" class=\"menu-item-card\">\n        <h3 aria-label=\"Tacos - $14.00\">Tacos</h3>\n        <p id=\"tacos-desc\">Corn tortilla with cilantro and onion, choice of meat</p>\n        <div aria-describedby=\"tacos-desc\">\n          <span class=\"spicy-indicator\" aria-label=\"Spicy\"></span>\n        </div>\n      </div>\n    </div>\n  </section>\n</main>"
+        }
+      }
+    ],
+    "performance_improvements": [
+      {
+        "type": "performance",
+        "priority": "medium",
+        "action": "Optimize images and loading",
+        "description": "Improve page loading speed and performance",
+        "code_snippet": {
+          "html": "<!-- Optimized image with loading attributes -->\n<img src=\"image.jpg\" \n     srcset=\"image-400.jpg 400w, image-800.jpg 800w, image-1200.jpg 120w\" \n     sizes=\"(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw\" \n     alt=\"Menu item\" \n     loading=\"lazy\" \n     decoding=\"async\">\n\n<!-- Resource hints for performance -->\n<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\n<link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\n<link rel=\"dns-prefetch\" href=\"//www.google-analytics.com\">\n<link rel=\"preload\" href=\"assets/fonts/custom-font.woff2\" as=\"font\" type=\"font/woff2\" crossorigin>"
+        }
+      },
+      {
+        "type": "performance",
+        "priority": "low",
+        "action": "Implement code splitting and lazy loading",
+        "description": "Break down JavaScript into smaller chunks",
+        "code_snippet": {
+          "javascript": "// Example of lazy loading for non-critical JavaScript\nconst loadScript = (src) => {\n  return new Promise((resolve, reject) => {\n    const script = document.createElement('script');\n    script.src = src;\n    script.onload = resolve;\n    script.onerror = reject;\n    document.head.appendChild(script);\n });\n};\n\n// Load non-critical features only when needed\ndocument.addEventListener('DOMContentLoaded', () => {\n // Critical features\n  initEssentialFeatures();\n  \n  // Non-critical features loaded later\n  setTimeout(() => {\n    loadScript('non-critical-features.js')\n      .then(() => {\n        initNonCriticalFeatures();\n      })\n      .catch(err => console.error('Error loading non-critical features:', err));\n }, 2000);\n});"
+        }
+      }
+    ]
+  }
+}

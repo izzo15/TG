@@ -1,0 +1,288 @@
+{
+  "analysis": {
+    "apple_com": {
+      "layout": {
+        "header": "Minimalist navigation with fixed top bar, clean logo placement, subtle menu items",
+        "hero": "Large, high-quality product imagery with minimal text, strong visual hierarchy",
+        "navigation": "Horizontal navigation with dropdowns, minimal menu items",
+        "footer": "Comprehensive footer with multiple columns, legal information, and additional links"
+      },
+      "typography": {
+        "fonts": "San Francisco (system font), clean and modern",
+        "hierarchy": "Large headlines with ample whitespace, consistent font weights"
+      },
+      "color_palette": {
+        "primary": "White backgrounds with black text, product-specific accent colors",
+        "secondary": "Subtle grays for secondary elements"
+      },
+      "ui_ux_patterns": {
+        "buttons": "Minimalist with subtle hover effects, mostly text-based or outlined buttons",
+        "cards": "Clean product cards with subtle shadows and rounded corners",
+        "forms": "Minimal input fields with clear focus states"
+      },
+      "content_hierarchy": "Strong visual hierarchy with product imagery taking precedence, minimal text",
+      "interactive_elements": "Subtle hover animations, smooth transitions between sections",
+      "seo_meta_structure": "Strong focus on semantic HTML, structured data for products"
+    },
+    "airbnb_com": {
+      "layout": {
+        "header": "Search-focused header with logo, search bar, and user menu",
+        "hero": "Full-width hero image with search functionality overlay",
+        "navigation": "Search-driven navigation with filters and location-based content",
+        "footer": "Multi-column footer with regional and language options"
+      },
+      "typography": {
+        "fonts": "Cereal (custom font), friendly and approachable",
+        "hierarchy": "Clear section headers with descriptive subtext"
+      },
+      "color_palette": {
+        "primary": "Airbnb coral red (#FF5A5F), clean white backgrounds",
+        "secondary": "Soft grays and warm tones"
+      },
+      "ui_ux_patterns": {
+        "buttons": "Bold coral-colored primary buttons, subtle secondary buttons",
+        "cards": "Property cards with image, description, and pricing information",
+        "forms": "Search-focused forms with location and date inputs"
+      },
+      "content_hierarchy": "Search and discovery-focused with property listings taking center stage",
+      "interactive_elements": "Interactive maps, search filters, image carousels",
+      "seo_meta_structure": "Location-based SEO, property-specific meta tags"
+    },
+    "tesla_com": {
+      "layout": {
+        "header": "Minimal navigation with logo and hamburger menu",
+        "hero": "Full-screen immersive product imagery with minimal text",
+        "navigation": "Minimal horizontal navigation, mostly hamburger menu",
+        "footer": "Simple footer with essential links"
+      },
+      "typography": {
+        "fonts": "Helvetica Neue, clean and modern",
+        "hierarchy": "Large, bold headlines with minimal supporting text"
+      },
+      "color_palette": {
+        "primary": "Black, white, and subtle grays",
+        "secondary": "Occasional accent colors for CTAs"
+      },
+      "ui_ux_patterns": {
+        "buttons": "Minimalist buttons with subtle animations",
+        "cards": "Product cards with clean imagery and specifications",
+        "forms": "Minimal contact and configuration forms"
+      },
+      "content_hierarchy": "Product-focused with imagery and specifications taking precedence",
+      "interactive_elements": "Immersive scrolling experiences, configuration tools",
+      "seo_meta_structure": "Product-focused SEO with technical specifications"
+    },
+    "shopify_com": {
+      "layout": {
+        "header": "Clean navigation with product and resource links",
+        "hero": "Conversion-focused hero with clear value proposition and CTA",
+        "navigation": "Resource-focused navigation with extensive documentation links",
+        "footer": "Comprehensive footer with resources, legal, and support links"
+      },
+      "typography": {
+        "fonts": "Custom sans-serif, professional and approachable",
+        "hierarchy": "Clear information architecture with strong section headers"
+      },
+      "color_palette": {
+        "primary": "Purple (#96BF48) and dark blue (#2E3A47)",
+        "secondary": "Clean whites and subtle grays"
+      },
+      "ui_ux_patterns": {
+        "buttons": "Bold purple primary buttons, clear secondary options",
+        "cards": "Feature cards with icons and descriptive text",
+        "forms": "Lead generation and signup forms"
+      },
+      "content_hierarchy": "Business-focused with features and benefits clearly highlighted",
+      "interactive_elements": "Product demos, feature comparisons, interactive guides",
+      "seo_meta_structure": "E-commerce focused SEO with business and feature targeting"
+    },
+    "spotify_com": {
+      "layout": {
+        "header": "Music-focused navigation with user account and search",
+        "hero": "Music and artist-focused hero sections with dynamic content",
+        "navigation": "Music category navigation with personalized recommendations",
+        "footer": "Multi-column footer with language and regional options"
+      },
+      "typography": {
+        "fonts": "Circular, custom sans-serif that's music industry appropriate",
+        "hierarchy": "Music and artist-focused with album art and track information"
+      },
+      "color_palette": {
+        "primary": "Green (#1DB954) and black",
+        "secondary": "Dark backgrounds with vibrant music imagery"
+      },
+      "ui_ux_patterns": {
+        "buttons": "Green primary buttons with bold calls to action",
+        "cards": "Album and playlist cards with artist information",
+        "forms": "Login and signup forms with social integration"
+      },
+      "content_hierarchy": "Music content takes precedence with artist and album information",
+      "interactive_elements": "Music player, playlist management, social features",
+      "seo_meta_structure": "Artist and album-focused SEO with music discovery"
+    },
+    "stripe_com": {
+      "layout": {
+        "header": "Developer-focused navigation with documentation links",
+        "hero": "Clear value proposition with developer-focused messaging",
+        "navigation": "Documentation and product-focused navigation",
+        "footer": "Developer resources and company information"
+      },
+      "typography": {
+        "fonts": "Custom sans-serif, technical and clean",
+        "hierarchy": "Developer-focused with clear API and feature documentation"
+      },
+      "color_palette": {
+        "primary": "Blue (#008CDD) and clean whites",
+        "secondary": "Subtle grays for technical information"
+      },
+      "ui_ux_patterns": {
+        "buttons": "Blue primary buttons with clear developer actions",
+        "cards": "API and feature cards with technical specifications",
+        "forms": "Developer signup and contact forms"
+      },
+      "content_hierarchy": "Developer-focused content with technical specifications and documentation",
+      "interactive_elements": "API documentation, code examples, interactive demos",
+      "seo_meta_structure": "Developer-focused SEO with technical keywords"
+    },
+    "dropbox_com": {
+      "layout": {
+        "header": "Business-focused navigation with product and pricing links",
+        "hero": "Conversion-focused with clear value proposition and CTA",
+        "navigation": "Product and solution-focused navigation",
+        "footer": "Comprehensive footer with business and individual user options"
+      },
+      "typography": {
+        "fonts": "Custom sans-serif, professional and approachable",
+        "hierarchy": "Business-focused with clear solution descriptions"
+      },
+      "color_palette": {
+        "primary": "Blue (#0061FF) and clean whites",
+        "secondary": "Subtle grays and accent colors"
+      },
+      "ui_ux_patterns": {
+        "buttons": "Blue primary buttons with clear conversion paths",
+        "cards": "Solution cards with business use cases",
+        "forms": "Business signup and trial forms"
+      },
+      "content_hierarchy": "Business-focused with clear value propositions and use cases",
+      "interactive_elements": "Product demos, interactive tutorials, business calculators",
+      "seo_meta_structure": "Business and productivity-focused SEO"
+    },
+    "medium_com": {
+      "layout": {
+        "header": "Content-focused navigation with search and user profile",
+        "hero": "Editorial-style layout with featured stories",
+        "navigation": "Topic and category-based navigation",
+        "footer": "Simple footer with essential links"
+      },
+      "typography": {
+        "fonts": "Charter (serif for body text), clean and readable",
+        "hierarchy": "Editorial-style with clear article structure"
+      },
+      "color_palette": {
+        "primary": "Clean whites with dark text",
+        "secondary": "Subtle grays for background and borders"
+      },
+      "ui_ux_patterns": {
+        "buttons": "Minimalist with subtle hover effects",
+        "cards": "Article cards with featured images and author information",
+        "forms": "Login and writing-focused forms"
+      },
+      "content_hierarchy": "Content-first with articles and stories taking precedence",
+      "interactive_elements": "Reading progress indicators, clapping reactions, follow buttons",
+      "seo_meta_structure": "Content-focused SEO with article and author targeting"
+    },
+    "behance_net": {
+      "layout": {
+        "header": "Creative-focused navigation with search and user profile",
+        "hero": "Portfolio and project showcase",
+        "navigation": "Creative category and project-based navigation",
+        "footer": "Creative industry-focused links and resources"
+      },
+      "typography": {
+        "fonts": "Custom sans-serif, creative and modern",
+        "hierarchy": "Visual content takes precedence with typography supporting",
+        "hierarchy": "Visual content takes precedence with typography supporting"
+      },
+      "color_palette": {
+        "primary": "Black and white with creative project colors",
+        "secondary": "Behance blue (#0057FF) for accents"
+      },
+      "ui_ux_patterns": {
+        "buttons": "Minimalist with creative project emphasis",
+        "cards": "Project cards with large imagery and creator information",
+        "forms": "Portfolio and project submission forms"
+      },
+      "content_hierarchy": "Visual projects take precedence with creator information",
+      "interactive_elements": "Project browsing, filtering, and creative interaction",
+      "seo_meta_structure": "Creative project and portfolio-focused SEO"
+    },
+    "dribbble_com": {
+      "layout": {
+        "header": "Designer-focused navigation with search and user profile",
+        "hero": "Design showcase with featured projects",
+        "navigation": "Design category and designer-focused navigation",
+        "footer": "Designer resources and community links"
+      },
+      "typography": {
+        "fonts": "Custom sans-serif, design industry appropriate",
+        "hierarchy": "Visual design takes precedence with supporting text",
+        "hierarchy": "Visual design takes precedence with supporting text"
+      },
+      "color_palette": {
+        "primary": "Dribbble pink (#EA4C89) and clean whites",
+        "secondary": "Vibrant designer portfolio colors"
+      },
+      "ui_ux_patterns": {
+        "buttons": "Pink primary buttons with designer actions",
+        "cards": "Design shot cards with large imagery and designer info",
+        "forms": "Designer signup and portfolio submission forms"
+      },
+      "content_hierarchy": "Design shots and portfolios take precedence",
+      "interactive_elements": "Design browsing, liking, following, and commenting",
+      "seo_meta_structure": "Design-focused SEO with portfolio and designer targeting"
+    }
+  },
+ "common_patterns": {
+    "layout": [
+      "Clean, minimalist header navigation",
+      "Conversion-focused hero sections",
+      "Content-first approach",
+      "Mobile-first responsive design",
+      "Sticky navigation on scroll"
+    ],
+    "typography": [
+      "Custom or carefully selected fonts",
+      "Clear visual hierarchy",
+      "Ample whitespace",
+      "High contrast for readability"
+    ],
+    "color_palettes": [
+      "Limited color palettes with strong accent colors",
+      "Dark mode options increasingly common",
+      "Brand-specific color schemes",
+      "High contrast for accessibility"
+    ],
+    "ui_ux_patterns": [
+      "Micro-interactions and hover effects",
+      "Card-based layouts",
+      "Progressive disclosure",
+      "Clear and prominent CTAs",
+      "Loading states and skeleton screens"
+    ],
+    "content_hierarchy": [
+      "Clear value propositions",
+      "Benefit-focused messaging",
+      "Social proof and testimonials",
+      "Scannable content with headers",
+      "Visual content prioritization"
+    ],
+    "interactive_elements": [
+      "Smooth scrolling experiences",
+      "Animated transitions",
+      "Interactive product demos",
+      "Personalized recommendations",
+      "Search and filtering tools"
+    ]
+  }
+}

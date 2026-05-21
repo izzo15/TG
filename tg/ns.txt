@@ -1,0 +1,71 @@
+PROJECT: Taqueria Guadalajara Website — Final Phase Polish
+
+GOAL:
+Fix menu navigation behavior on mobile and redesign the language switcher for a cleaner, modern look.
+
+TASKS:
+
+1️⃣ MENU NAVIGATION FIX
+- Problem: On the mobile version of the site, the “Tortas” and “Kids Meals” buttons under the Menu section don’t navigate or scroll to their respective sections. All other menu categories work correctly.
+- Expected Behavior:
+  - When a user clicks “Tortas,” the page should smoothly scroll or jump to the “Tortas” section.
+  - When a user clicks “Kids Meals,” it should scroll or jump to that section.
+- Likely Cause:
+  - Missing or mismatched anchor IDs.
+  - Event listener not firing for those two menu items.
+  - Mobile event handling issue (e.g., `onClick` not bound correctly or prevented by another overlay).
+- Fix Instructions:
+  - Verify that each menu button (including Tortas and Kids Meals) has a working `href="#section-id"` or an assigned click handler that calls `scrollIntoView()`.
+  - Make sure the corresponding section divs have matching IDs, e.g.:
+    ```
+    <section id="tortas">...</section>
+    <section id="kids-meals">...</section>
+    ```
+  - Test on mobile Safari and Chrome for smooth scrolling behavior.
+  - Ensure no overlapping z-index layers or invisible elements block the click.
+
+2️⃣ LANGUAGE SWITCHER REDESIGN
+- Problem: The English ↔ Spanish toggle looks misaligned on mobile; when toggled, the knob or button slides too far (beyond its container, all the way to the “ES” side).
+- Goal: Replace the toggle with a cleaner, more intuitive design.
+
+Design Alternatives (choose one or suggest better):
+  **Option A: Two simple buttons**
+  - "EN" | "ES" side by side
+  - Highlight the active one with a background color or underline
+  - Example:
+    ```
+    [ EN ] [ ES ]
+    ```
+  - Smooth transition with minimal animation.
+
+  **Option B: Dropdown Selector**
+  - A small dropdown that shows the current language and allows switching:
+    ```
+    🌐 English ▼
+    ```
+    expands to “Español”.
+  - Works consistently on desktop and mobile.
+
+  **Option C: Compact Flag Buttons**
+  - Small flag icons for English and Spanish (🇺🇸 / 🇲🇽).
+  - Clicking one switches instantly, no toggle animation needed.
+  - Keep it minimal and aligned top-right or in the navbar.
+
+Implementation Guidelines:
+- Use consistent styling (border-radius, font, and spacing) to match the site’s design.
+- Center vertically within the navbar or header.
+- Ensure responsive sizing (doesn’t overflow or push elements on mobile).
+- Add hover and active states for better UX.
+
+3️⃣ GENERAL POLISH
+- After fixes, test navigation and language toggle on:
+  - Desktop Chrome / Safari
+  - Mobile Safari / Chrome (iOS + Android)
+- Confirm no console errors or unresponsive areas.
+- Ensure both menu navigation and language switcher remain functional after page reload.
+
+OUTPUT:
+Deliver updated HTML/CSS/JS files or component snippets that:
+- Fix Tortas and Kids Meals navigation
+- Implement a cleaner, modern language switcher
+- Maintain responsive layout and consistent design style

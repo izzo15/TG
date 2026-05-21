@@ -1,0 +1,1190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu - Taqueria Guadalajara | Authentic Mexican Cuisine</title>
+ <meta name="description" content="Authentic Mexican menu at Taqueria Guadalajara in Ballston Spa, NY. Tacos, burritos, quesadillas, and more. Order delivery or pickup.">
+  <meta name="keywords" content="mexican menu, tacos, burritos, quesadillas, enchiladas, ballston spa, ny, taqueria menu">
+  <meta name="author" content="Taqueria Guadalajara">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.taqueriaguadalajara.com/menu.html">
+  
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Menu - Taqueria Guadalajara">
+  <meta property="og:description" content="Authentic Mexican menu at Taqueria Guadalajara in Ballston Spa, NY. Tacos, burritos, quesadillas, and more. Order delivery or pickup.">
+ <meta property="og:url" content="https://www.taqueriaguadalajara.com/menu.html">
+  <meta property="og:image" content="https://www.taqueriaguadalajara.com/assets/images/menu-og-image.jpg">
+  <meta property="og:site_name" content="Taqueria Guadalajara">
+  
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Menu - Taqueria Guadalajara">
+  <meta name="twitter:description" content="Authentic Mexican menu at Taqueria Guadalajara in Ballston Spa, NY. Tacos, burritos, quesadillas, and more. Order delivery or pickup.">
+ <meta name="twitter:image" content="https://www.taqueriaguadalajara.com/assets/images/menu-og-image.jpg">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Source+Sans+Pro:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'dorado': '#D4AF37',
+                        'purpura': '#4A235A',
+                        'rosa': '#E91E63',
+                        'naranja': '#FF5722',
+                    },
+                    fontFamily: {
+                        'display': ['"Cinzel Decorative"', 'cursive'],
+                        'body': ['"Source Sans Pro"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <link rel="stylesheet" href="assets/styles.css">
+    
+    <script src="assets/script.js"></script>
+</head>
+
+<body class="text-white">
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loading-screen">
+        <img src="https://media-cdn.grubhub.com/image/upload/d_search:browse-images:default.jpg/w_300,q_100,fl_lossy,dpr_2.0,c_fit,f_auto,h_300/xiqlsuk15yx0btxbzpm3" alt="Taqueria Guadalajara Logo" class="loading-logo">
+        <div class="loading-text" data-en="Taqueria Guadalajara" data-es="Taqueria Guadalajara">Taqueria Guadalajara</div>
+        <div class="loading-subtext" data-en="Authentic Mexican Cuisine" data-es="Cocina Mexicana Auténtica">Authentic Mexican Cuisine</div>
+        <div class="loading-progress">
+            <div class="loading-progress-bar"></div>
+        </div>
+    </div>
+
+    <!-- Language Toggle Switch -->
+    <div class="language-toggle-container" id="language-toggle-container">
+        <span class="language-label active" id="label-en">EN</span>
+        <label class="toggle-switch">
+          <input type="checkbox" id="language-toggle">
+          <span class="toggle-slider"></span>
+        </label>
+        <span class="language-label" id="label-es">ES</span>
+    </div>
+
+    <!-- Main Content -->
+    <div id="main-content" class="content-reveal">
+        <!-- Hours Banner -->
+        <div class="bg-gradient-to-r from-purpura via-rosa to-naranja py-2 px-4 hours-banner">
+            <div class="container mx-auto">
+                <div class="flex flex-wrap justify-center items-center gap-2 md:gap-4 text-white text-xs md:text-sm">
+                    <div class="flex items-center gap-1">
+                        <i class="far fa-clock text-dorado text-sm"></i>
+                        <span class="font-semibold" data-en="Hours:" data-es="Horario:">Hours:</span>
+                    </div>
+                    <div class="flex items-center gap-1">
+                        <span data-en="Mon-Thu: 11AM-8PM" data-es="Lun-Jue: 11AM-8PM">Mon-Thu: 11AM-8PM</span>
+                    </div>
+                    <div class="hidden md:block text-dorado">|</div>
+                    <div class="flex items-center gap-1">
+                        <span data-en="Fri-Sat: 11AM-8:30PM" data-es="Vie-Sáb: 11AM-8:30PM">Fri-Sat: 11AM-8:30PM</span>
+                    </div>
+                    <div class="hidden md:block text-dorado">|</div>
+                    <div class="flex items-center gap-1">
+                        <span data-en="Sun: 11AM-8PM" data-es="Dom: 11AM-8PM">Sun: 11AM-8PM</span>
+                    </div>
+                    <div class="hidden md:block text-dorado">|</div>
+                    <a href="tel:+15183091012" class="flex items-center gap-1 hover:text-dorado transition-colors text-sm">
+                        <i class="fas fa-phone"></i>
+                        <span class="font-semibold">(518) 309-1012</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Navigation -->
+        <nav class="section-bg py-3 px-4 fixed top-0 left-0 right-0 z-[999] shadow-2xl backdrop-blur-md" id="main-nav">
+            <div class="container mx-auto flex justify-between items-center">
+                <!-- Logo/Brand -->
+                <div class="flex items-center">
+                    <a href="index.html" class="flex items-center group">
+                        <img src="https://media-cdn.grubhub.com/image/upload/d_search:browse-images:default.jpg/w_300,q_100,fl_lossy,dpr_2.0,c_fit,f_auto,h_300/xiqlsuk15yx0btxbzpm3" alt="Taqueria Guadalajara Logo" class="w-10 h-10 md:w-14 md:h-14 mr-2 object-cover rounded-full border-2 border-dorado/30 transition-transform group-hover:scale-110 shadow-lg">
+                        <div class="hidden sm:block">
+                            <h2 class="text-base md:text-lg font-display font-bold text-dorado">Taqueria</h2>
+                            <p class="text-xs text-gray-300">Guadalajara</p>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Center - Persistent Order Buttons -->
+                <div class="flex gap-2">
+                    <a href="https://www.grubhub.com/restaurant/taqueria-guadalajara-mexican-restaurant-2007-doubleday-ave-ballston-spa/3115965" target="_blank" class="bg-naranja hover:bg-orange-600 text-white font-bold py-1 px-3 md:py-2 md:px-4 rounded-full transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl inline-flex items-center gap-1 text-xs md:text-sm hover-float-up glow-on-hover">
+                        <i class="fas fa-motorcycle text-xs"></i>
+                        <span class="hidden sm:inline" data-en="Delivery" data-es="Entrega">Delivery</span>
+                    </a>
+                    <a href="https://www.clover.com/online-ordering/taqueria-guadalajara-llc-ballston-spa" target="_blank" class="bg-dorado hover:bg-yellow-600 text-purpura font-bold py-1 px-3 md:py-2 md:px-4 rounded-full transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl inline-flex items-center gap-1 text-xs md:text-sm hover-float-up glow-on-hover">
+                        <i class="fas fa-shopping-bag text-xs"></i>
+                        <span class="hidden sm:inline" data-en="Pickup" data-es="Recoger">Pickup</span>
+                    </a>
+                </div>
+
+                <!-- Back to Home Button -->
+                <a href="index.html" class="bg-transparent border border-dorado text-dorado hover:bg-dorado hover:text-purpura font-bold py-1 px-3 md:py-2 md:px-4 rounded-full transition-all duration-300 transform hover:scale-105 inline-flex items-center gap-1 text-xs md:text-sm hover-float-up glow-on-hover">
+                    <i class="fas fa-home text-xs"></i>
+                    <span class="hidden sm:inline" data-en="Home" data-es="Inicio">Home</span>
+                </a>
+            </div>
+        </nav>
+
+        <!-- Menu Header -->
+        <section class="pt-32 pb-12 px-4 relative overflow-hidden">
+            <!-- Floating Elements -->
+            <div class="absolute top-10 left-5 opacity-20 text-4xl animate-pulse float-element">🌮</div>
+            <div class="absolute bottom-10 right-5 opacity-20 text-4xl animate-pulse float-element">🌯</div>
+            
+            <div class="container mx-auto text-center">
+                <h1 class="text-3xl md:text-5xl font-display font-bold text-dorado mb-4 scroll-reveal" data-en="Our Menu" data-es="Nuestro Menú">Our Menu</h1>
+                <p class="text-lg md:text-xl text-gray-200 max-w-3xl mx-auto mb-6 scroll-reveal" data-en="Discover the authentic flavors of Mexico with our traditional recipes passed down through generations." data-es="Descubre los sabores auténticos de México con nuestras recetas tradicionales transmitidas de generación en generación.">Discover the authentic flavors of Mexico with our traditional recipes passed down through generations.</p>
+                
+                <!-- Menu Legend -->
+                <div class="flex flex-wrap justify-center gap-4 mt-6 scroll-reveal">
+                    <div class="flex items-center gap-2">
+                        <span class="spicy-indicator"></span>
+                        <span class="text-sm" data-en="Spicy" data-es="Picante">Spicy</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <span class="veg-indicator"></span>
+                        <span class="text-sm" data-en="Vegetarian" data-es="Vegetariano">Vegetarian</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <span class="gluten-free-indicator"></span>
+                        <span class="text-sm" data-en="Gluten-Free" data-es="Sin Gluten">Gluten-Free</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+            <!-- Menu Navigation - FLOATING BAR STARTS BELOW LOGO -->
+            <div class="menu-category-nav py-3 shadow-lg">
+                <div class="container mx-auto px-2">
+                    <div class="flex overflow-x-auto space-x-2 pb-1 scrollbar-hide">
+                        <a href="#salads" class="category-link bg-dorado/20 text-dorado px-3 py-2 rounded-full whitespace-nowrap transition-all hover:bg-dorado hover:text-purpura" data-en="Salads" data-es="Ensaladas">Salads</a>
+                        <a href="#appetizers" class="category-link bg-dorado/20 text-dorado px-3 py-2 rounded-full whitespace-nowrap transition-all hover:bg-dorado hover:text-purpura" data-en="Appetizers" data-es="Aperitivos">Appetizers</a>
+                        <a href="#tacos" class="category-link bg-dorado/20 text-dorado px-3 py-2 rounded-full whitespace-nowrap transition-all hover:bg-dorado hover:text-purpura" data-en="Tacos" data-es="Tacos">Tacos</a>
+                        <a href="#burritos" class="category-link bg-dorado/20 text-dorado px-3 py-2 rounded-full whitespace-nowrap transition-all hover:bg-dorado hover:text-purpura" data-en="Burritos" data-es="Burritos">Burritos</a>
+                        <a href="#quesadillas" class="category-link bg-dorado/20 text-dorado px-3 py-2 rounded-full whitespace-nowrap transition-all hover:bg-dorado hover:text-purpura" data-en="Quesadillas" data-es="Quesadillas">Quesadillas</a>
+                        <a href="#enchiladas" class="category-link bg-dorado/20 text-dorado px-3 py-2 rounded-full whitespace-nowrap transition-all hover:bg-dorado hover:text-purpura" data-en="Enchiladas" data-es="Enchiladas">Enchiladas</a>
+                        <a href="#platos-fuertes" class="category-link bg-dorado/20 text-dorado px-3 py-2 rounded-full whitespace-nowrap transition-all hover:bg-dorado hover:text-purpura" data-en="Main Dishes" data-es="Platos Fuertes">Main Dishes</a>
+                        <a href="#soups" class="category-link bg-dorado/20 text-dorado px-3 py-2 rounded-full whitespace-nowrap transition-all hover:bg-dorado hover:text-purpura" data-en="Soups & Seafood" data-es="Sopas y Mariscos">Soups & Seafood</a>
+                        <a href="#sides" class="category-link bg-dorado/20 text-dorado px-3 py-2 rounded-full whitespace-nowrap transition-all hover:bg-dorado hover:text-purpura" data-en="Sides" data-es="Acompañamientos">Sides</a>
+                        <a href="#tortas" class="category-link bg-dorado/20 text-dorado px-3 py-2 rounded-full whitespace-nowrap transition-all hover:bg-dorado hover:text-purpura" data-en="Tortas" data-es="Tortas">Tortas</a>
+                        <a href="#kids" class="category-link bg-dorado/20 text-dorado px-3 py-2 rounded-full whitespace-nowrap transition-all hover:bg-dorado hover:text-purpura" data-en="Kids Meals" data-es="Comidas para Niños">Kids Meals</a>
+                        <a href="#desserts" class="category-link bg-dorado/20 text-dorado px-3 py-2 rounded-full whitespace-nowrap transition-all hover:bg-dorado hover:text-purpura" data-en="Desserts" data-es="Postres">Desserts</a>
+                        <a href="#drinks" class="category-link bg-dorado/20 text-dorado px-3 py-2 rounded-full whitespace-nowrap transition-all hover:bg-dorado hover:text-purpura" data-en="Drinks" data-es="Bebidas">Drinks</a>
+                    </div>
+                </div>
+            </div>
+
+        <!-- Menu Content - FIXED TO SHOW FULL MENU -->
+        <div class="container mx-auto px-4 py-8 menu-content-container">
+            <!-- Salads Section -->
+            <section id="salads" class="mb-12 scroll-reveal menu-section">
+                <h2 class="text-2xl md:text-3xl font-display font-bold text-dorado mb-6 text-center" data-en="Salads" data-es="Ensaladas">Salads</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <!-- Taco Salad -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Taco Salad" data-es="Ensalada de Tacos">Taco Salad</h3>
+                            <span class="text-dorado font-bold">$16.99</span>
+                        </div>
+                        <p class="text-gray-300 mb-3" data-en="Crispy flour tortilla with beef or chicken, refried beans, lettuce, tomatoes, cheese, sour cream, and guacamole" data-es="Tortilla crujiente de harina con carne molida o pollo, frijoles refritos, lechuga, tomates, queso, crema agria y guacamole">Crispy flour tortilla with beef or chicken, refried beans, lettuce, tomatoes, cheese, sour cream, and guacamole</p>
+                        <p class="text-gray-300 mb-3" data-en="Add shrimp +$3" data-es="Añadir camarones +$3">Add shrimp +$3</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Appetizers Section -->
+            <section id="appetizers" class="mb-12 scroll-reveal menu-section">
+                <h2 class="text-2xl md:text-3xl font-display font-bold text-dorado mb-6 text-center" data-en="Appetizers" data-es="Aperitivos">Appetizers</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <!-- Chips & Guacamole -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Chips & Guacamole" data-es="Totopos y Guacamole">Chips & Guacamole</h3>
+                            <span class="text-dorado font-bold">$9.00</span>
+                        </div>
+                    
+                    <!-- Molcajete -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Molcajete" data-es="Molcajete">Molcajete</h3>
+                            <span class="text-dorado font-bold">$8.00</span>
+                        </div>
+                    
+                    <!-- Chorizo Dip -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Chorizo Dip" data-es="Dip de Chorizo">Chorizo Dip</h3>
+                            <span class="text-dorado font-bold">$9.00</span>
+                        </div>
+                    
+                    <!-- Bean & Cheese Dip -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Bean & Cheese Dip" data-es="Dip de Frijoles y Queso">Bean & Cheese Dip</h3>
+                            <span class="text-dorado font-bold">$10.99</span>
+                        </div>
+                    
+                    <!-- Nachos -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Nachos" data-es="Nachos">Nachos</h3>
+                            <span class="text-dorado font-bold">$9.00</span>
+                        </div>
+                        <p class="text-gray-300 mb-3" data-en="Topped with beans, cheese dip, pico de gallo, lettuce" data-es="Cubiertos con frijoles, queso derretido, pico de gallo, lechuga">Topped with beans, cheese dip, pico de gallo, lettuce</p>
+                        <p class="text-gray-300 mb-3" data-en="Choice of meat: steak, chicken, pork, chorizo, supreme +$2" data-es="Elección de carne: bistec, pollo, cerdo, chorizo, supreme +$2">Choice of meat: steak, chicken, pork, chorizo, supreme +$2</p>
+                        <p class="text-gray-300 mb-3" data-en="Shrimp +$3" data-es="Camarones +$3">Shrimp +$3</p>
+                    </div>
+                    
+                    <!-- Tostadas -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Tostadas" data-es="Tostadas">Tostadas</h3>
+                            <span class="text-dorado font-bold">$14.99</span>
+                        </div>
+                        <p class="text-gray-300 mb-3" data-en="Each corn tortilla topped with beans, pico de gallo, crema, guacamole, and lettuce" data-es="Cada tortilla de maíz cubierta con frijoles, pico de gallo, crema, guacamole y lechuga">Each corn tortilla topped with beans, pico de gallo, crema, guacamole, and lettuce</p>
+                        <p class="text-gray-300 mb-3" data-en="Choice of meat: al pastor, steak, chicken, pork, chorizo" data-es="Elección de carne: al pastor, bistec, pollo, cerdo, chorizo">Choice of meat: al pastor, steak, chicken, pork, chorizo</p>
+                    </div>
+                        <p class="text-gray-300 mb-3">Each corn tortilla topped with beans, pico de gallo, crema, guacamole, and lettuce</p>
+                        <p class="text-gray-300 mb-3">Choice of meat: al pastor, steak, chicken, pork, chorizo</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tacos Section -->
+            <section id="tacos" class="mb-12 scroll-reveal menu-section">
+                <h2 class="text-2xl md:text-3xl font-display font-bold text-dorado mb-6 text-center" data-en="Tacos" data-es="Tacos">Tacos</h2>
+                <p class="text-center text-gray-300 mb-6 text-sm" data-en="Served on soft corn tortillas with onions, cilantro, and lime. All tacos come with your choice of side." data-es="Servidos en tortillas de maíz suaves con cebollas, cilantro y limón. Todos los tacos incluyen su elección de acompañamiento.">Served on soft corn tortillas with onions, cilantro, and lime. All tacos come with your choice of side.</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <!-- Al Pastor Taco -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Al Pastor" data-es="Al Pastor">Al Pastor</h3>
+                            <span class="text-dorado font-bold">$3.50</span>
+                        </div>
+                        <p class="text-gray-300 mb-3" data-en="Marinated pork with pineapple, onions, and cilantro." data-es="Cerdo marinado con piña, cebollas y cilantro.">Marinated pork with pineapple, onions, and cilantro.</p>
+                        <div class="flex gap-2">
+                            <span class="spicy-indicator" title="Spicy"></span>
+                        </div>
+                    </div>
+                    
+                    <!-- Carne Asada Taco -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Carne Asada" data-es="Carne Asada">Carne Asada</h3>
+                            <span class="text-dorado font-bold">$4.00</span>
+                        </div>
+                        <p class="text-gray-300 mb-3" data-en="Grilled steak with onions, cilantro, and avocado salsa." data-es="Bistec a la parrilla con cebollas, cilantro y salsa de aguacate.">Grilled steak with onions, cilantro, and avocado salsa.</p>
+                        <div class="flex gap-2">
+                            <span class="gluten-free-indicator" title="Gluten-Free"></span>
+                        </div>
+                    </div>
+                    
+                    <!-- Carnitas Taco -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Carnitas" data-es="Carnitas">Carnitas</h3>
+                            <span class="text-dorado font-bold">$3.50</span>
+                        </div>
+                        <p class="text-gray-300 mb-3" data-en="Slow-cooked pulled pork with onions and cilantro." data-es="Cerdo desmenuzado cocido a fuego lento con cebollas y cilantro.">Slow-cooked pulled pork with onions and cilantro.</p>
+                        <div class="flex gap-2">
+                            <span class="gluten-free-indicator" title="Gluten-Free"></span>
+                        </div>
+                    </div>
+
+                    <!-- Pescado Taco -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Pescado" data-es="Pescado">Pescado</h3>
+                            <span class="text-dorado font-bold">$4.50</span>
+                        </div>
+                        <p class="text-gray-300 mb-3" data-en="Grilled fish with cabbage slaw and chipotle mayo." data-es="Pescado a la parrilla con ensalada de repollo y mayonesa de chipotle.">Grilled fish with cabbage slaw and chipotle mayo.</p>
+                        <div class="flex gap-2">
+                            <span class="gluten-free-indicator" title="Gluten-Free"></span>
+                        </div>
+                    </div>
+
+                    <!-- Vegetariano Taco -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Vegetariano" data-es="Vegetariano">Vegetariano</h3>
+                            <span class="text-dorado font-bold">$3.50</span>
+                        </div>
+                        <p class="text-gray-300 mb-3" data-en="Grilled vegetables with beans and avocado." data-es="Verduras a la parrilla con frijoles y aguacate.">Grilled vegetables with beans and avocado.</p>
+                        <div class="flex gap-2">
+                            <span class="veg-indicator" title="Vegetarian"></span>
+                            <span class="gluten-free-indicator" title="Gluten-Free"></span>
+                        </div>
+                    </div>
+
+                    <!-- Pollo Asado Taco -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Pollo Asado" data-es="Pollo Asado">Pollo Asado</h3>
+                            <span class="text-dorado font-bold">$3.75</span>
+                        </div>
+                        <p class="text-gray-300 mb-3" data-en="Grilled chicken with onions and cilantro." data-es="Pollo a la parrilla con cebollas y cilantro.">Grilled chicken with onions and cilantro.</p>
+                        <div class="flex gap-2">
+                            <span class="gluten-free-indicator" title="Gluten-Free"></span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Burritos Section -->
+            <section id="burritos" class="mb-12 scroll-reveal menu-section">
+                <h2 class="text-2xl md:text-3xl font-display font-bold text-dorado mb-6 text-center" data-en="Burritos" data-es="Burritos">Burritos</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <!-- Burrito Supreme -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Burrito Supreme" data-es="Burrito Supreme">Burrito Supreme</h3>
+                            <span class="text-dorado font-bold">$12.9</span>
+                        </div>
+                        <p class="text-gray-300 mb-3" data-en="Large flour tortilla filled with your choice of meat, beans, rice, cheese, and toppings." data-es="Tortilla de harina grande rellena con su elección de carne, frijoles, arroz, queso y toppings.">Large flour tortilla filled with your choice of meat, beans, rice, cheese, and toppings.</p>
+                    </div>
+
+                    <!-- California Burrito -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="California Burrito" data-es="Burrito California">California Burrito</h3>
+                            <span class="text-dorado font-bold">$13.99</span>
+                        </div>
+                        <p class="text-gray-300 mb-3" data-en="Carne asada, french fries, cheese, guacamole, and sour cream." data-es="Carne asada, papas fritas, queso, guacamole y crema agria.">Carne asada, french fries, cheese, guacamole, and sour cream.</p>
+                    </div>
+
+                    <!-- Vegetarian Burrito -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Vegetarian Burrito" data-es="Burrito Vegetariano">Vegetarian Burrito</h3>
+                            <span class="text-dorado font-bold">$11.99</span>
+                        </div>
+                        <p class="text-gray-300 mb-3" data-en="Black beans, rice, grilled vegetables, cheese, and guacamole." data-es="Frijoles negros, arroz, verduras a la parrilla, queso y guacamole.">Black beans, rice, grilled vegetables, cheese, and guacamole.</p>
+                        <div class="flex gap-2">
+                            <span class="veg-indicator" title="Vegetarian"></span>
+                            <span class="gluten-free-indicator" title="Gluten-Free"></span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Quesadillas Section -->
+            <section id="quesadillas" class="mb-12 scroll-reveal menu-section">
+                <h2 class="text-2xl md:text-3xl font-display font-bold text-dorado mb-6 text-center" data-en="Quesadillas" data-es="Quesadillas">Quesadillas</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <!-- Quesadilla Regular -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Quesadilla Regular" data-es="Quesadilla Regular">Quesadilla Regular</h3>
+                            <span class="text-dorado font-bold">$8.99</span>
+                        </div>
+                        <p class="text-gray-300 mb-3" data-en="Flour tortilla with melted cheese and your choice of filling." data-es="Tortilla de harina con queso derretido y su elección de relleno.">Flour tortilla with melted cheese and your choice of filling.</p>
+                    </div>
+
+                    <!-- Quesadilla de Carne -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Quesadilla de Carne" data-es="Quesadilla de Carne">Quesadilla de Carne</h3>
+                            <span class="text-dorado font-bold">$10.99</span>
+                        </div>
+                        <p class="text-gray-300 mb-3" data-en="Flour tortilla with grilled steak, peppers, onions, and melted cheese." data-es="Tortilla de harina con bistec a la parrilla, pimientos, cebollas y queso derretido.">Flour tortilla with grilled steak, peppers, onions, and melted cheese.</p>
+                        <div class="flex gap-2">
+                            <span class="spicy-indicator" title="Spicy"></span>
+                        </div>
+                    </div>
+
+                    <!-- Quesadilla Vegetariana -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Quesadilla Vegetariana" data-es="Quesadilla Vegetariana">Quesadilla Vegetariana</h3>
+                            <span class="text-dorado font-bold">$9.99</span>
+                        </div>
+                        <p class="text-gray-300 mb-3" data-en="Flour tortilla with grilled vegetables, beans, cheese, and guacamole." data-es="Tortilla de harina con verduras a la parrilla, frijoles, queso y guacamole.">Flour tortilla with grilled vegetables, beans, cheese, and guacamole.</p>
+                        <div class="flex gap-2">
+                            <span class="veg-indicator" title="Vegetarian"></span>
+                        </div>
+                    
+                    <!-- Birria Quesadilla -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Birria Quesadilla" data-es="Quesadilla Birria">Birria Quesadilla</h3>
+                            <span class="text-dorado font-bold">$15.00</span>
+                        </div>
+                    
+                    <!-- Shrimp Quesadilla -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Shrimp Quesadilla" data-es="Quesadilla de Camarón">Shrimp Quesadilla</h3>
+                            <span class="text-dorado font-bold">$16.99</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Enchiladas Section -->
+            <section id="enchiladas" class="mb-12 scroll-reveal menu-section">
+                <h2 class="text-2xl md:text-3xl font-display font-bold text-dorado mb-6 text-center" data-en="Enchiladas" data-es="Enchiladas">Enchiladas</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <!-- Enchiladas Verdes -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Enchiladas Verdes" data-es="Enchiladas Verdes">Enchiladas Verdes</h3>
+                            <span class="text-dorado font-bold">$11.99</span>
+                        </div>
+                        <p class="text-gray-300 mb-3" data-en="Three corn tortillas filled with chicken, covered with green salsa and melted cheese." data-es="Tres tortillas de maíz rellenas de pollo, cubiertas con salsa verde y queso derretido.">Three corn tortillas filled with chicken, covered with green salsa and melted cheese.</p>
+                    </div>
+
+                    <!-- Enchiladas Rojas -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Enchiladas Rojas" data-es="Enchiladas Rojas">Enchiladas Rojas</h3>
+                            <span class="text-dorado font-bold">$11.99</span>
+                        </div>
+                        <p class="text-gray-300 mb-3" data-en="Three corn tortillas filled with beef, covered with red salsa and melted cheese." data-es="Tres tortillas de maíz rellenas de res, cubiertas con salsa roja y queso derretido.">Three corn tortillas filled with beef, covered with red salsa and melted cheese.</p>
+                        <div class="flex gap-2">
+                            <span class="spicy-indicator" title="Spicy"></span>
+                        </div>
+                    </div>
+
+                    <!-- Enchiladas de Queso -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Enchiladas de Queso" data-es="Enchiladas de Queso">Enchiladas de Queso</h3>
+                            <span class="text-dorado font-bold">$10.99</span>
+                        </div>
+                        <p class="text-gray-300 mb-3" data-en="Three corn tortillas filled with cheese, covered with your choice of salsa and melted cheese." data-es="Tres tortillas de maíz rellenas de queso, cubiertas con su elección de salsa y queso derretido.">Three corn tortillas filled with cheese, covered with your choice of salsa and melted cheese.</p>
+                        <div class="flex gap-2">
+                            <span class="veg-indicator" title="Vegetarian"></span>
+                        </div>
+                    </div>
+                    
+                    <!-- Enchiladas de Pollo -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Enchiladas de Pollo" data-es="Enchiladas de Pollo">Enchiladas de Pollo</h3>
+                            <span class="text-dorado font-bold">$13.99</span>
+                        </div>
+                        <p class="text-gray-300 mb-3" data-en="Three corn tortillas filled with chicken, covered with red or green salsa and melted cheese." data-es="Tres tortillas de maíz rellenas de pollo, cubiertas con salsa roja o verde y queso derretido.">Three corn tortillas filled with chicken, covered with red or green salsa and melted cheese.</p>
+                    </div>
+                    
+                    <!-- Enchiladas de Carne -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Enchiladas de Carne" data-es="Enchiladas de Carne">Enchiladas de Carne</h3>
+                            <span class="text-dorado font-bold">$14.99</span>
+                        </div>
+                        <p class="text-gray-300 mb-3" data-en="Three corn tortillas filled with beef, covered with red or green salsa and melted cheese." data-es="Tres tortillas de maíz rellenas de res, cubiertas con salsa roja o verde y queso derretido.">Three corn tortillas filled with beef, covered with red or green salsa and melted cheese.</p>
+                        <div class="flex gap-2">
+                            <span class="spicy-indicator" title="Spicy"></span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Main Dishes Section -->
+            <section id="platos-fuertes" class="mb-12 scroll-reveal menu-section">
+                <h2 class="text-2xl md:text-3xl font-display font-bold text-dorado mb-6 text-center" data-en="Main Dishes" data-es="Platos Fuertes">Main Dishes</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <!-- Carne Asada Plate -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Carne Asada Plate" data-es="Plato de Carne Asada">Carne Asada Plate</h3>
+                            <span class="text-dorado font-bold">$16.9</span>
+                        </div>
+                        <p class="text-gray-300 mb-3" data-en="Grilled steak served with rice, beans, and tortillas." data-es="Bistec a la parrilla servido con arroz, frijoles y tortillas.">Grilled steak served with rice, beans, and tortillas.</p>
+                    </div>
+
+                    <!-- Pollo Asado Plate -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Pollo Asado Plate" data-es="Plato de Pollo Asado">Pollo Asado Plate</h3>
+                            <span class="text-dorado font-bold">$15.99</span>
+                        </div>
+                        <p class="text-gray-300 mb-3" data-en="Grilled chicken served with rice, beans, and tortillas." data-es="Pollo a la parrilla servido con arroz, frijoles y tortillas.">Grilled chicken served with rice, beans, and tortillas.</p>
+                    </div>
+
+                    <!-- Pescado Frito -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Pescado Frito" data-es="Pescado Frito">Pescado Frito</h3>
+                            <span class="text-dorado font-bold">$17.99</span>
+                        </div>
+                        <p class="text-gray-300 mb-3" data-en="Crispy fried fish served with rice, beans, and fresh salsa." data-es="Pescado frito crujiente servido con arroz, frijoles y salsa fresca.">Crispy fried fish served with rice, beans, and fresh salsa.</p>
+                    </div>
+                    
+                    <!-- Combo Plate -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Combo Plate" data-es="Plato Combo">Combo Plate</h3>
+                            <span class="text-dorado font-bold">$18.99</span>
+                        </div>
+                        <p class="text-gray-300 mb-3" data-en="Choice of two meats served with rice, beans, and tortillas." data-es="Elección de dos carnes servidas con arroz, frijoles y tortillas.">Choice of two meats served with rice, beans, and tortillas.</p>
+                    </div>
+                    
+                    <!-- Family Pack -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Family Pack" data-es="Paquete Familiar">Family Pack</h3>
+                            <span class="text-dorado font-bold">$39.99</span>
+                        </div>
+                        <p class="text-gray-300 mb-3" data-en="Feeds 4-6 people with choice of meats, rice, beans, and tortillas." data-es="Alimenta a 4-6 personas con elección de carnes, arroz, frijoles y tortillas.">Feeds 4-6 people with choice of meats, rice, beans, and tortillas.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sides Section -->
+            <section id="sides" class="mb-12 scroll-reveal menu-section">
+                <h2 class="text-2xl md:text-3xl font-display font-bold text-dorado mb-6 text-center" data-en="Sides" data-es="Acompañamientos">Sides</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <!-- Mexican Rice -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Mexican Rice" data-es="Arroz Mexicano">Mexican Rice</h3>
+                            <span class="text-dorado font-bold">$3.99</span>
+                        </div>
+                        <p class="text-gray-300 mb-3" data-en="Traditional Mexican rice with tomatoes and spices." data-es="Arroz mexicano tradicional con tomates y especias.">Traditional Mexican rice with tomatoes and spices.</p>
+                    </div>
+
+                    <!-- Refried Beans -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Refried Beans" data-es="Frijoles Refritos">Refried Beans</h3>
+                            <span class="text-dorado font-bold">$3.49</span>
+                        </div>
+                        <p class="text-gray-300 mb-3" data-en="Creamy refried beans with onions and cilantro." data-es="Frijoles refritos cremosos con cebollas y cilantro.">Creamy refried beans with onions and cilantro.</p>
+                        <div class="flex gap-2">
+                            <span class="veg-indicator" title="Vegetarian"></span>
+                            <span class="gluten-free-indicator" title="Gluten-Free"></span>
+                        </div>
+                    </div>
+
+                    <!-- Guacamole -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Guacamole" data-es="Guacamole">Guacamole</h3>
+                            <span class="text-dorado font-bold">$5.99</span>
+                        </div>
+                        <p class="text-gray-300 mb-3" data-en="Fresh avocado, tomato, onion, cilantro, and lime." data-es="Aguacate fresco, tomate, cebolla, cilantro y limón.">Fresh avocado, tomato, onion, cilantro, and lime.</p>
+                        <div class="flex gap-2">
+                            <span class="veg-indicator" title="Vegetarian"></span>
+                            <span class="gluten-free-indicator" title="Gluten-Free"></span>
+                        </div>
+                    </div>
+                    
+                    <!-- Chips & Salsa -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Chips & Salsa" data-es="Totopos y Salsa">Chips & Salsa</h3>
+                            <span class="text-dorado font-bold">$4.99</span>
+                        </div>
+                        <p class="text-gray-300 mb-3" data-en="Crispy tortilla chips with fresh tomato salsa." data-es="Totopos crujientes con salsa de tomate fresca.">Crispy tortilla chips with fresh tomato salsa.</p>
+                        <div class="flex gap-2">
+                            <span class="veg-indicator" title="Vegetarian"></span>
+                            <span class="gluten-free-indicator" title="Gluten-Free"></span>
+                        </div>
+                    
+                    <!-- Pico de Gallo -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Pico de Gallo" data-es="Pico de Gallo">Pico de Gallo</h3>
+                            <span class="text-dorado font-bold">$3.99</span>
+                        </div>
+                        <p class="text-gray-300 mb-3" data-en="Fresh diced tomatoes, onions, cilantro, and jalapeños." data-es="Tomates frescos en cubos, cebollas, cilantro y jalapeños.">Fresh diced tomatoes, onions, cilantro, and jalapeños.</p>
+                        <div class="flex gap-2">
+                            <span class="veg-indicator" title="Vegetarian"></span>
+                            <span class="gluten-free-indicator" title="Gluten-Free"></span>
+                        </div>
+                    
+                    <!-- Crema -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Crema" data-es="Crema">Crema</h3>
+                            <span class="text-dorado font-bold">$2.99</span>
+                        </div>
+                        <p class="text-gray-300 mb-3" data-en="Traditional Mexican cream with a hint of lime." data-es="Crema mexicana tradicional con un toque de lima.">Traditional Mexican cream with a hint of lime.</p>
+                        <div class="flex gap-2">
+                            <span class="veg-indicator" title="Vegetarian"></span>
+                            <span class="gluten-free-indicator" title="Gluten-Free"></span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Soups Section -->
+            <section id="soups" class="mb-12 scroll-reveal menu-section">
+                <h2 class="text-2xl md:text-3xl font-display font-bold text-dorado mb-6 text-center" data-en="Soups" data-es="Sopas">Soups</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <!-- Homemade Chicken Soup -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Homemade Chicken Soup" data-es="Sopa de Pollo Casera">Homemade Chicken Soup</h3>
+                            <span class="text-dorado font-bold">$12.99</span>
+                        </div>
+                        <p class="text-gray-300 mb-3" data-en="Traditional chicken soup with vegetables and rice." data-es="Sopa de pollo tradicional con verduras y arroz.">Traditional chicken soup with vegetables and rice.</p>
+                        <div class="flex gap-2">
+                            <span class="gluten-free-indicator" title="Gluten-Free"></span>
+                        </div>
+                    </div>
+
+                    <!-- Shrimp Cocktail -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Shrimp Cocktail" data-es="Cóctel de Camarón">Shrimp Cocktail</h3>
+                            <span class="text-dorado font-bold">$15.99</span>
+                        </div>
+                        <p class="text-gray-300 mb-3" data-en="Fresh shrimp cocktail with avocado, cucumber, and tomato." data-es="Cóctel de camarón fresco con aguacate, pepino y tomate.">Fresh shrimp cocktail with avocado, cucumber, and tomato.</p>
+                        <div class="flex gap-2">
+                            <span class="gluten-free-indicator" title="Gluten-Free"></span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Desserts Section -->
+            <section id="desserts" class="mb-12 scroll-reveal menu-section">
+                <h2 class="text-2xl md:text-3xl font-display font-bold text-dorado mb-6 text-center" data-en="Desserts" data-es="Postres">Desserts</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <!-- Tres Leches Cake -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Tres Leches Cake" data-es="Pastel Tres Leches">Tres Leches Cake</h3>
+                            <span class="text-dorado font-bold">$8.00</span>
+                        </div>
+                        <p class="text-gray-300 mb-3" data-en="Sweet, creamy custard dessert soaked in three-milk mixture." data-es="Postre de custard dulce y cremoso empapado en una mezcla de tres leches.">Sweet, creamy custard dessert soaked in three-milk mixture.</p>
+                    </div>
+
+                    <!-- Fried Dough Sticks -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Fried Dough Sticks" data-es="Churros">Fried Dough Sticks</h3>
+                            <span class="text-dorado font-bold">$6.59</span>
+                        </div>
+                        <p class="text-gray-300 mb-3" data-en="Covered in cinnamon & sugar." data-es="Cubiertos de canela y azúcar.">Covered in cinnamon & sugar.</p>
+                    </div>
+
+                    <!-- Mozzarella Stick -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Mozzarella Stick" data-es="Palitos de Mozzarella">Mozzarella Stick</h3>
+                            <span class="text-dorado font-bold">$6.59</span>
+                        </div>
+                        <p class="text-gray-300 mb-3" data-en="Served with ranchera sauce." data-es="Servido con salsa ranchera.">Served with ranchera sauce.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Drinks Section -->
+            <section id="drinks" class="mb-12 scroll-reveal menu-section">
+                <h2 class="text-2xl md:text-3xl font-display font-bold text-dorado mb-6 text-center" data-en="Drinks" data-es="Bebidas">Drinks</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <!-- Horchata -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Horchata" data-es="Horchata">Horchata</h3>
+                            <span class="text-dorado font-bold">$3.50</span>
+                        </div>
+                        <p class="text-gray-300 mb-3" data-en="Traditional rice drink with cinnamon and vanilla." data-es="Bebida tradicional de arroz con canela y vainilla.">Traditional rice drink with cinnamon and vanilla.</p>
+                    </div>
+
+                    <!-- Jamaica -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Jamaica" data-es="Jamaica">Jamaica</h3>
+                            <span class="text-dorado font-bold">$3.25</span>
+                        </div>
+                        <p class="text-gray-300 mb-3" data-en="Refreshing hibiscus flower drink, sweet and tart." data-es="Refrescante bebida de flor de jamaica, dulce y ácida.">Refreshing hibiscus flower drink, sweet and tart.</p>
+                        <div class="flex gap-2">
+                            <span class="veg-indicator" title="Vegetarian"></span>
+                            <span class="gluten-free-indicator" title="Gluten-Free"></span>
+                        </div>
+                    </div>
+
+                    <!-- Margarita -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Margarita" data-es="Margarita">Margarita</h3>
+                            <span class="text-dorado font-bold">$6.99</span>
+                        </div>
+                        <p class="text-gray-300 mb-3" data-en="Classic cocktail with tequila, lime juice, and triple sec." data-es="Cóctel clásico con tequila, jugo de lima y triple sec.">Classic cocktail with tequila, lime juice, and triple sec.</p>
+                        <div class="flex gap-2">
+                            <span class="spicy-indicator" title="Spicy"></span>
+                        </div>
+                    
+                    <!-- Coca-Cola, Sprite, Fanta -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Coca-Cola, Sprite, Fanta" data-es="Coca-Cola, Sprite, Fanta">Coca-Cola, Sprite, Fanta</h3>
+                            <span class="text-dorado font-bold">$4.00</span>
+                        </div>
+                    
+                    <!-- Jarritos -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Jarritos" data-es="Jarritos">Jarritos</h3>
+                            <span class="text-dorado font-bold">$3.50</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Agua Fresca -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Agua Fresca" data-es="Agua Fresca">Agua Fresca</h3>
+                            <span class="text-dorado font-bold">$3.50</span>
+                        </div>
+                        <p class="text-gray-30 mb-3" data-en="Horchata, Jamaica" data-es="Horchata, Jamaica">Horchata, Jamaica</p>
+                    </div>
+                    
+                    <!-- Bottled Water -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Bottled Water" data-es="Agua Embotellada">Bottled Water</h3>
+                            <span class="text-dorado font-bold">$2.50</span>
+                        </div>
+                    
+                    <!-- Canned Soda -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Canned Soda" data-es="Refresco en Lata">Canned Soda</h3>
+                            <span class="text-dorado font-bold">$2.00</span>
+                        </div>
+                        <p class="text-gray-300 mb-3" data-en="Coke, Diet Coke, Sprite, Orange, Ginger Ale" data-es="Coca-Cola, Coca-Cola Light, Sprite, Naranja, Ginger Ale">Coke, Diet Coke, Sprite, Orange, Ginger Ale</p>
+                    </div>
+                    
+                    <!-- Chocolate Milk -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Chocolate Milk" data-es="Leche con Chocolate">Chocolate Milk</h3>
+                            <span class="text-dorado font-bold">$2.00</span>
+                        </div>
+                    
+                    <!-- Non-Alcoholic Pina Colada -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Non-Alcoholic Pina Colada" data-es="Piña Colada Sin Alcohol">Non-Alcoholic Pina Colada</h3>
+                            <span class="text-dorado font-bold">$6.99</span>
+                        </div>
+                    
+                    <!-- Non-Alcoholic Strawberry Daiquiri -->
+                    <div class="menu-item-card card-bg rounded-xl p-4 hover-float-up">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-lg font-bold text-dorado" data-en="Non-Alcoholic Strawberry Daiquiri" data-es="Daiquiri de Fresa Sin Alcohol">Non-Alcoholic Strawberry Daiquiri</h3>
+                            <span class="text-dorado font-bold">$6.99</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Call to Action -->
+            <section class="py-8 text-center scroll-reveal">
+                <div class="card-bg rounded-2xl p-6 max-w-4xl mx-auto">
+                    <h2 class="text-2xl font-display font-bold text-dorado mb-4" data-en="Ready to Order?" data-es="¿Listo para Ordenar?">Ready to Order?</h2>
+                    <p class="text-gray-200 mb-6 text-sm" data-en="Choose your preferred method to enjoy our authentic Mexican flavors" data-es="Elige tu método preferido para disfrutar de nuestros sabores mexicanos auténticos">Choose your preferred method to enjoy our authentic Mexican flavors</p>
+                    
+                    <div class="flex flex-col sm:flex-row justify-center gap-4">
+                        <a href="https://www.grubhub.com/restaurant/taqueria-guadalajara-mexican-restaurant-2007-doubleday-ave-ballston-spa/3115965" target="_blank" class="bg-naranja hover:bg-orange-600 text-white font-bold py-3 px-6 rounded-full transition-all duration-300 transform hover:scale-105 inline-flex items-center gap-2 text-sm shadow-xl glow-on-hover">
+                            <i class="fas fa-motorcycle"></i>
+                            <span data-en="Order Delivery" data-es="Pedir Entrega">Order Delivery</span>
+                        </a>
+                        
+                        <a href="https://www.clover.com/online-ordering/taqueria-guadalajara-llc-ballston-spa" target="_blank" class="bg-dorado hover:bg-yellow-600 text-purpura font-bold py-3 px-6 rounded-full transition-all duration-300 transform hover:scale-105 inline-flex items-center gap-2 text-sm shadow-xl glow-on-hover">
+                            <i class="fas fa-shopping-bag"></i>
+                            <span data-en="Order Pickup" data-es="Pedir para Recoger">Order Pickup</span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Footer -->
+        <footer class="section-bg text-white py-6">
+            <div class="container mx-auto px-4 text-center">
+                <img src="https://media-cdn.grubhub.com/image/upload/d_search:browse-images:default.jpg/w_300,q_100,fl_lossy,dpr_2.0,c_fit,f_auto,h_300/xiqlsuk15yx0btxbzpm3" alt="Taqueria Guadalajara Logo" class="w-16 h-16 mx-auto mb-3 object-contain">
+                <p class="text-base font-display">© <span id="current-year">2024</span> Taqueria Guadalajara. All rights reserved.</p>
+                <p class="mt-2 text-gray-300 text-sm" data-en="Authentic Mexican Cuisine • Order Delivery or Pickup" data-es="Cocina Mexicana Auténtica • Ordena Entrega o Recoge">Authentic Mexican Cuisine • Order Delivery or Pickup</p>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        // Language toggle functionality
+        let currentLanguage = 'en';
+        const languageToggle = document.getElementById('language-toggle');
+        const labelEn = document.getElementById('label-en');
+        const labelEs = document.getElementById('label-es');
+        
+        // Update language labels
+        function updateLanguageLabels() {
+            if (currentLanguage === 'en') {
+                labelEn.classList.add('active');
+                labelEs.classList.remove('active');
+            } else {
+                labelEn.classList.remove('active');
+                labelEs.classList.add('active');
+            }
+        }
+        
+        // Toggle language function
+        function toggleLanguage() {
+            currentLanguage = currentLanguage === 'en' ? 'es' : 'en';
+            languageToggle.checked = currentLanguage === 'es';
+            updateLanguageLabels();
+            
+            // Update all translatable elements
+            document.querySelectorAll('[data-en]').forEach(element => {
+                if (currentLanguage === 'en') {
+                    element.textContent = element.getAttribute('data-en');
+                } else {
+                    element.textContent = element.getAttribute('data-es');
+                }
+            });
+        }
+        
+        // Initialize toggle state
+        languageToggle.addEventListener('change', toggleLanguage);
+        updateLanguageLabels();
+
+        // Loading screen transition
+        const loadingScreen = document.getElementById('loading-screen');
+        const mainContent = document.getElementById('main-content');
+        
+        setTimeout(function() {
+            loadingScreen.style.opacity = '0';
+            loadingScreen.style.transform = 'scale(1.1)';
+            
+            setTimeout(function() {
+                loadingScreen.style.display = 'none';
+                mainContent.classList.add('content-visible');
+                
+                // Ensure all menu content is visible after loading
+                document.querySelectorAll('.menu-section').forEach(section => {
+                    section.style.visibility = 'visible';
+                    section.style.display = 'block';
+                });
+            }, 800);
+        }, 2500);
+
+        // Scroll reveal animations - FIXED VERSION
+        function initScrollReveal() {
+            const scrollElements = document.querySelectorAll('.scroll-reveal');
+            
+            const elementInView = (el) => {
+                const elementTop = el.getBoundingClientRect().top;
+                return elementTop <= (window.innerHeight * 0.85);
+            };
+            
+            const displayScrollElement = (element) => {
+                element.classList.add('visible');
+            };
+            
+            const handleScrollAnimation = () => {
+                scrollElements.forEach((el) => {
+                    if (elementInView(el)) {
+                        displayScrollElement(el);
+                    }
+                });
+            };
+            
+            // Use requestAnimationFrame for smoother performance
+            let ticking = false;
+            window.addEventListener('scroll', () => {
+                if (!ticking) {
+                    requestAnimationFrame(() => {
+                        handleScrollAnimation();
+                        ticking = false;
+                    });
+                    ticking = true;
+                }
+            });
+            
+            // Initial check
+            handleScrollAnimation();
+        }
+        
+        // Smooth scrolling for menu navigation - FIXED
+        function initSmoothScroll() {
+            document.querySelectorAll('.category-link').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    const target = document.querySelector(targetId);
+                    
+                    if (target) {
+                        const navHeight = document.getElementById('main-nav').offsetHeight;
+                        const categoryNavHeight = document.querySelector('.menu-category-nav').offsetHeight;
+                        const totalOffset = navHeight + categoryNavHeight + 20;
+                        const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - totalOffset;
+                        
+                        window.scrollTo({
+                            top: targetPosition,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        }
+        
+        // Menu category active state - FIXED VERSION (No more jumping)
+        function initMenuCategoryActive() {
+            const sections = document.querySelectorAll('.menu-section');
+            const navLinks = document.querySelectorAll('.category-link');
+            
+            // Remove any problematic visibility/display manipulation
+            sections.forEach(section => {
+                // Ensure sections are always visible and properly displayed
+                section.style.visibility = 'visible';
+                section.style.display = 'block';
+                section.style.opacity = '1';
+                section.style.minHeight = 'auto';
+            });
+            
+            let isScrolling = false;
+            
+            window.addEventListener('scroll', () => {
+                if (isScrolling) return;
+                
+                isScrolling = true;
+                
+                let current = '';
+                const scrollPosition = window.scrollY + 200; // Increased offset for better detection
+                
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    const sectionHeight = section.clientHeight;
+                    if (scrollPosition >= sectionTop && scrollPosition < sectionTop + sectionHeight) {
+                        current = section.getAttribute('id');
+                    }
+                });
+                
+                navLinks.forEach(link => {
+                    link.classList.remove('bg-dorado', 'text-purpura');
+                    link.classList.add('bg-dorado/20', 'text-dorado');
+                    if (link.getAttribute('href').substring(1) === current) {
+                        link.classList.remove('bg-dorado/20', 'text-dorado');
+                        link.classList.add('bg-dorado', 'text-purpura');
+                    }
+                });
+                
+                setTimeout(() => {
+                    isScrolling = false;
+                }, 100);
+            });
+        }
+        
+        // Mobile Carousel Functionality
+        function initMobileCarousels() {
+            // Only activate on mobile devices
+            if (window.innerWidth > 768) return;
+            
+            const sections = document.querySelectorAll('.menu-section');
+            
+            sections.forEach(section => {
+                const grid = section.querySelector('.grid');
+                if (!grid) return;
+                
+                const items = Array.from(grid.children);
+                if (items.length <= 1) return; // No need for carousel if only one item
+                
+                // Create carousel structure
+                const carouselContainer = document.createElement('div');
+                carouselContainer.className = 'menu-carousel-container';
+                
+                const carousel = document.createElement('div');
+                carousel.className = 'menu-carousel';
+                
+                // Wrap each item in carousel item wrapper
+                items.forEach(item => {
+                    const carouselItem = document.createElement('div');
+                    carouselItem.className = 'menu-carousel-item';
+                    carouselItem.appendChild(item.cloneNode(true));
+                    carousel.appendChild(carouselItem);
+                });
+                
+                carouselContainer.appendChild(carousel);
+                
+                // Add navigation buttons
+                const prevBtn = document.createElement('button');
+                prevBtn.className = 'carousel-nav prev';
+                prevBtn.innerHTML = '<i class="fas fa-chevron-left"></i>';
+                prevBtn.setAttribute('aria-label', 'Previous item');
+                
+                const nextBtn = document.createElement('button');
+                nextBtn.className = 'carousel-nav next';
+                nextBtn.innerHTML = '<i class="fas fa-chevron-right"></i>';
+                nextBtn.setAttribute('aria-label', 'Next item');
+                
+                carouselContainer.appendChild(prevBtn);
+                carouselContainer.appendChild(nextBtn);
+                
+                // Add dots indicator
+                const dotsContainer = document.createElement('div');
+                dotsContainer.className = 'carousel-dots';
+                items.forEach((_, index) => {
+                    const dot = document.createElement('div');
+                    dot.className = 'carousel-dot' + (index === 0 ? ' active' : '');
+                    dot.setAttribute('data-index', index);
+                    dotsContainer.appendChild(dot);
+                });
+                
+                // Add swipe hint
+                const swipeHint = document.createElement('div');
+                swipeHint.className = 'swipe-hint';
+                swipeHint.innerHTML = '<i class="fas fa-hand-pointer"></i> Swipe to see more';
+                swipeHint.setAttribute('data-en', 'Swipe to see more');
+                swipeHint.setAttribute('data-es', 'Desliza para ver más');
+                if (currentLanguage === 'es') {
+                    swipeHint.textContent = 'Desliza para ver más';
+                }
+                
+                // Replace grid with carousel
+                grid.parentNode.replaceChild(carouselContainer, grid);
+                section.appendChild(dotsContainer);
+                section.appendChild(swipeHint);
+                
+                // Carousel state
+                let currentIndex = 0;
+                let startX = 0;
+                let isDragging = false;
+                
+                // Update carousel position
+                function updateCarousel() {
+                    carousel.style.transform = `translateX(-${currentIndex * 100}%)`;
+                    
+                    // Update dots
+                    dotsContainer.querySelectorAll('.carousel-dot').forEach((dot, index) => {
+                        dot.classList.toggle('active', index === currentIndex);
+                    });
+                    
+                    // Update button states
+                    prevBtn.style.opacity = currentIndex === 0 ? '0.5' : '1';
+                    nextBtn.style.opacity = currentIndex === items.length - 1 ? '0.5' : '1';
+                    
+                    // Hide swipe hint after first interaction
+                    if (currentIndex > 0) {
+                        swipeHint.style.display = 'none';
+                    }
+                }
+                
+                // Navigation handlers
+                prevBtn.addEventListener('click', () => {
+                    if (currentIndex > 0) {
+                        currentIndex--;
+                        updateCarousel();
+                    }
+                });
+                
+                nextBtn.addEventListener('click', () => {
+                    if (currentIndex < items.length - 1) {
+                        currentIndex++;
+                        updateCarousel();
+                    }
+                });
+                
+                // Dot navigation
+                dotsContainer.querySelectorAll('.carousel-dot').forEach(dot => {
+                    dot.addEventListener('click', () => {
+                        currentIndex = parseInt(dot.getAttribute('data-index'));
+                        updateCarousel();
+                    });
+                });
+                
+                // Touch/swipe handlers
+                carousel.addEventListener('touchstart', (e) => {
+                    startX = e.touches[0].clientX;
+                    isDragging = true;
+                    carousel.style.transition = 'none';
+                }, { passive: true });
+                
+                carousel.addEventListener('touchmove', (e) => {
+                    if (!isDragging) return;
+                    
+                    const currentX = e.touches[0].clientX;
+                    const diff = startX - currentX;
+                    const offset = -currentIndex * carousel.offsetWidth - diff;
+                    carousel.style.transform = `translateX(${offset}px)`;
+                }, { passive: true });
+                
+                carousel.addEventListener('touchend', (e) => {
+                    if (!isDragging) return;
+                    isDragging = false;
+                    
+                    carousel.style.transition = 'transform 0.3s ease-out';
+                    
+                    const endX = e.changedTouches[0].clientX;
+                    const diff = startX - endX;
+                    
+                    // Swipe threshold
+                    if (Math.abs(diff) > 50) {
+                        if (diff > 0 && currentIndex < items.length - 1) {
+                            currentIndex++;
+                        } else if (diff < 0 && currentIndex > 0) {
+                            currentIndex--;
+                        }
+                    }
+                    
+                    updateCarousel();
+                }, { passive: true });
+                
+                // Initial setup
+                updateCarousel();
+            });
+        }
+        
+        // Better resize handler (no page reload)
+        let resizeTimer;
+        window.addEventListener('resize', () => {
+            clearTimeout(resizeTimer);
+            resizeTimer = setTimeout(() => {
+                // Only reinitialize mobile carousels if needed, don't reload page
+                if (window.innerWidth <= 768) {
+                    initMobileCarousels();
+                }
+            }, 250);
+        });
+        
+        // Initialize everything - FIXED VERSION
+        document.addEventListener('DOMContentLoaded', function() {
+            // Set current year first
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+            
+            // Initialize core functionality
+            initScrollReveal();
+            initSmoothScroll();
+            initMenuCategoryActive();
+            
+            // Only initialize mobile carousels if needed
+            if (window.innerWidth <= 768) {
+                initMobileCarousels();
+            }
+
+            // Ensure all menu content is properly visible
+            setTimeout(() => {
+                document.querySelectorAll('.menu-section').forEach(section => {
+                    section.style.visibility = 'visible';
+                    section.style.display = 'block';
+                    section.style.opacity = '1';
+                });
+            }, 100);
+        });
+
+        // Additional fix for mobile menu display - SIMPLIFIED
+        window.addEventListener('load', function() {
+            document.querySelectorAll('.menu-section').forEach(section => {
+                section.style.visibility = 'visible';
+                section.style.display = 'block';
+                section.style.opacity = '1';
+            });
+        });
+    </script>
+</body>
+</html>
